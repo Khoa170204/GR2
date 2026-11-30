@@ -59,13 +59,16 @@ def initial_scores(experiments, model, tokenizer, frames, synthetic, batch_size,
     return scores
 
 
-def weight_table(experiment, scores, size, blend="relative", strength=0.5):
+def weight_table(experiment, scores, size, blend="relative", strength=0.5, weight_mode = "clip"):
     table = pd.DataFrame({'synthetic_index': np.arange(size)})
     base = np.ones(size)
     if experiment in USE_RLN:
         for key in 'RLN':
             table[key] = scores[key]
-        table['Q'], base = make_weights(scores['R'], scores['L'], scores['N'], 0.5, 2.0)
+        mode = weight_mode if experiment in ('E3', 'E4') else 'clip'
+        table['Q'], base = make_weights(
+            scores['R'], scores['L'], scores['N'], 0.5, 2.0, mode=mode
+        )
     table['base'] = base
     if experiment in USE_GRADIENT:
         table['G'] = scores['G']
@@ -80,7 +83,10 @@ def weight_table(experiment, scores, size, blend="relative", strength=0.5):
             base = strength * g
         else:
             raise ValueError(f"Unknown blend: {blend}")
-    table['weight'] = np.clip(base, 0.5, 2.0)
+    if experiment in USE_GRADIENT:
+        base = np.clip(base, 0.5, 2.0)
+
+    table['weight'] = base
     return table
 
 
@@ -138,6 +144,7 @@ class BoundedWeights(TrainerCallback):
             self.experiment, self.scores, len(self.synthetic),
             blend=self.config.get("blend", "relative"),
             strength=self.config.get("gradient_strength", 0.5),
+            weight_mode=self.config.get("weight_mode", "clip"),
         )
         self.data.update(table.weight.to_numpy())
         table.to_csv(self.folder / f'epoch_{epoch:03}.csv', index=False)

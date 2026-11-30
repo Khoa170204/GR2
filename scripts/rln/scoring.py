@@ -1,10 +1,10 @@
 """Per-example predictions, gradients of the classifier, and RLN normalization."""
 import gc
 import random
-
 import numpy as np
 import torch
 
+from sklearn.preprocessing import QuantileTransformer
 from data_utils import normalize_label
 
 
@@ -69,14 +69,43 @@ def assigned_label_probabilities(
     return np.asarray(result, dtype=np.float64)
 
 
-def make_weights(R, L, N, minimum, maximum):
+def make_weights(R, L, N, minimum, maximum, mode="clip"):
     Q = R * L * N
-    if (
-        not np.isfinite(Q).all()
-        or Q.mean() <= 1e-12
-    ):
+    mean_q = Q.mean()
+
+    if not np.isfinite(Q).all() or mean_q <= 1e-12:
         raise ValueError('Invalid or near-zero mean RLN score. Inspect component scores.')
-    weights = np.clip(Q / Q.mean(), minimum, maximum)
+
+    r = Q / mean_q
+
+    if mode == "clip":
+        weights = np.clip(r, minimum, maximum)
+
+    elif mode == "raw":
+        weights = r
+
+    elif mode in ("minmax", "quantile"):
+        r_min = r.min()
+        r_max = r.max()
+
+        if r_min == r_max:
+            # Mọi câu bằng điểm nhau, dùng trọng số đồng đều như E2.
+            weights = np.ones_like(r)
+
+        elif mode == "minmax":
+            weights = (r - r_min) / (r_max - r_min)
+
+        else:
+            transformer = QuantileTransformer(
+                n_quantiles=len(r),
+                output_distribution="uniform",
+                random_state=0,
+            )
+            weights = transformer.fit_transform(r.reshape(-1, 1)).ravel()
+
+    else:
+        raise ValueError(f"Unknown weight mode: {mode}")
+
     return Q, weights
 
 

@@ -38,6 +38,12 @@ def parse_args():
         default="relative",
     )
     parser.add_argument("--gradient-strength", type=float, default=0.5)
+    parser.add_argument(
+        "--weight-mode",
+        choices=["clip", "raw", "minmax", "quantile"],
+        default="clip",
+        help="Synthetic weight transformation for E3 and E4.",
+    )
     args = parser.parse_args()
     if not 0 <= args.gradient_strength <= 1:
         parser.error("--gradient-strength must be between 0 and 1.")
@@ -104,6 +110,11 @@ def run_dataset(args, dataset, folder):
                     gradient_strength=args.gradient_strength, weight_bounds=[0.5, 2])
     config["blend"] = args.blend
     config["gradient_strength"] = args.gradient_strength
+    if args.weight_mode != "clip":
+        config["weight_mode"] = args.weight_mode
+        settings["weight_bounds"] = (
+            None if args.weight_mode == "raw" else [0.0, 1.0]
+        )
     manifest = folder / 'run_config.json'
     if manifest.exists():
         previous = read_json(manifest)
