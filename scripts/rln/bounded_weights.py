@@ -61,6 +61,47 @@ def initial_scores(experiments, model, tokenizer, frames, synthetic, batch_size,
 
 def weight_table(experiment, scores, size, blend="relative", strength=0.5, weight_mode = "clip"):
     table = pd.DataFrame({'synthetic_index': np.arange(size)})
+    if experiment in ("E6", "E7", "E8") and weight_mode == "minmax":
+        for key in ("R", "L", "N", "G"):
+            table[key] = scores[key]
+
+        # mode="raw" trả về Q và r = Q / mean(Q).
+        # Hai cận chỉ được make_weights dùng khi mode="clip".
+        q, r = make_weights(
+            scores["R"], scores["L"], scores["N"],
+            minimum=0.5, maximum=2.0, mode="raw",
+        )
+        g = np.asarray(scores["G"], dtype=np.float64)
+
+        if blend == "add":
+            combined = r + strength * g
+        elif blend == "relative":
+            combined = r * (1.0 + strength * g)
+        elif blend == "th1":
+            combined = 1.0 - strength * r + strength * g
+        elif blend == "th2":
+            combined = 1.0 - (strength * r + strength * g)
+        else:
+            raise ValueError(f"Unsupported blend for final Min-Max: {blend}")
+
+        if not np.isfinite(combined).all():
+            raise ValueError("Non-finite combined RLN and gradient scores.")
+
+        lower = combined.min()
+        upper = combined.max()
+
+        if upper == lower:
+            # Mọi câu bằng điểm nhau: áp dụng quy ước trọng số đồng đều.
+            weights = np.ones_like(combined)
+        else:
+            weights = (combined - lower) / (upper - lower)
+
+        table["Q"] = q
+        table["r"] = r
+        table["base"] = r
+        table["combined"] = combined
+        table["weight"] = weights
+        return table
     base = np.ones(size)
     if experiment in USE_RLN:
         for key in 'RLN':

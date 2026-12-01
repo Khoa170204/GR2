@@ -34,7 +34,7 @@ def parse_args():
     parser.add_argument('--output-root', type=Path, default=Path('output/rln_results'))
     parser.add_argument('--validation-only', action='store_true')
     parser.add_argument(
-        "--blend", choices=["relative", "add", "product", "gradient_only"],
+        "--blend", choices=["relative", "add", "product", "gradient_only", "th1", "th2"],
         default="relative",
     )
     parser.add_argument("--gradient-strength", type=float, default=0.5)
