@@ -81,6 +81,8 @@ def weight_table(experiment, scores, size, blend="relative", strength=0.5, weigh
             combined = 1.0 - strength * r + strength * g
         elif blend == "th2":
             combined = 1.0 - (strength * r + strength * g)
+        elif blend == "convex":
+            combined = (1.0 - strength) * r + strength * g
         else:
             raise ValueError(f"Unsupported blend for final Min-Max: {blend}")
 

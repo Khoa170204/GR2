@@ -34,7 +34,7 @@ def parse_args():
     parser.add_argument('--output-root', type=Path, default=Path('output/rln_results'))
     parser.add_argument('--validation-only', action='store_true')
     parser.add_argument(
-        "--blend", choices=["relative", "add", "product", "gradient_only", "th1", "th2"],
+        "--blend", choices=["relative", "add", "product", "gradient_only", "th1", "th2", "convex"],
         default="relative",
     )
     parser.add_argument("--gradient-strength", type=float, default=0.5)
@@ -45,6 +45,11 @@ def parse_args():
         help="Synthetic weight transformation for E3 and E4.",
     )
     args = parser.parse_args()
+    if args.blend == "convex":
+        if args.weight_mode != "minmax":
+            parser.error("--blend convex requires --weight-mode minmax.")
+        if not set(args.experiments).issubset({"E6", "E7", "E8"}):
+            parser.error("--blend convex is supported for E6, E7 and E8.")
     if not 0 <= args.gradient_strength <= 1:
         parser.error("--gradient-strength must be between 0 and 1.")
     if bool(args.twitter_train_file) != bool(args.twitter_validation_file):
