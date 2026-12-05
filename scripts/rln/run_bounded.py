@@ -44,6 +44,11 @@ def parse_args():
         default="clip",
         help="Synthetic weight transformation for E3 and E4.",
     )
+    parser.add_argument('--diagnose', action='store_true',
+        help='Step 0: compare gradient signals with a one-step lookahead (trains M0 only).')
+    parser.add_argument('--lookahead-n', type=int, default=300)
+    parser.add_argument('--lookahead-lrs', nargs='+', type=float, default=[1e-3, 1e-2])
+    parser.add_argument('--val-cap', type=int, default=512)
     args = parser.parse_args()
     if args.blend == "convex":
         if args.weight_mode != "minmax":
@@ -156,6 +161,10 @@ def run_dataset(args, dataset, folder):
     write_json(m0_info, {**m0_selection, 'fingerprint': identity})
     m0.to('cuda' if torch.cuda.is_available() else 'cpu')
     scores = initial_scores(pending, m0, tokenizer, frames, syn, args.score_batch_size, config)
+    if args.diagnose:
+        from diagnose_signals import run_diagnosis
+        run_diagnosis(args, dataset, folder, m0, tokenizer, frames, syn, scores, config)
+        return
     m0.cpu()
     release_gpu()
     seed_rows = frames['seed'].assign(weight=1.0)
@@ -216,6 +225,10 @@ def main():
         folder = args.output_root / dataset / f'train_seed_{args.train_seed}'
         with locked(folder / '.run.lock'):
             run_dataset(args, dataset, folder)
+    if args.diagnose:
+        from diagnose_signals import report
+        report(args.output_root)
+        return
     summarize(args.output_root)
 
 
