@@ -24,7 +24,7 @@ METHODS = {
     'E13': 'R*L, every step',
     'E14': 'L*N, every step',
 }
-USE_RLN = {'E3', 'E4', 'E6', 'E7', 'E8'}
+USE_RLN = {'E3', 'E4', 'E6', 'E7', 'E8', 'E9', 'E10', 'E11', 'E12', 'E13', 'E14'}
 USE_GRADIENT = {'E5', 'E6', 'E7', 'E8'}
 DYNAMIC_L = {'E4', 'E7', 'E8', 'E10'}
 STEP = {'E9': ('RN', 'L'), 'E11': ('RN', 'inv'), 'E12': ('', 'L'),
