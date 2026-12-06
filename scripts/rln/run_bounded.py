@@ -10,7 +10,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--datasets', nargs='+', choices=['phrasebank', 'twitter', 'finsent'],
                         default=['phrasebank', 'twitter', 'finsent'])
-    parser.add_argument('--experiments', nargs='+', choices=[f'E{i}' for i in range(1, 9)],
+    parser.add_argument('--experiments', nargs='+', choices=[f'E{i}' for i in range(1, 15)],
                         default=['E5', 'E6', 'E7', 'E8'])
     parser.add_argument('--train-seed', type=int, default=42)
     parser.add_argument('--split-seed', type=int, default=24266)
@@ -98,7 +98,7 @@ def run_dataset(args, dataset, folder):
     import torch
     from transformers import set_seed
     from bounded_m0 import train_m0
-    from bounded_weights import BoundedWeights, METHODS, USE_GRADIENT, initial_scores
+    from bounded_weights import BoundedWeights, METHODS, USE_GRADIENT, initial_scores, STEP, step_base
     from run_io import frame_sha256, read_json, write_json
     from bounded_weights import MutableWeights
     from reference import frozen_meta
@@ -181,8 +181,12 @@ def run_dataset(args, dataset, folder):
             if experiment not in ('E1', 'E2'):
                 data = MutableWeights(trainer.train_dataset, len(frames['seed']), len(syn))
                 trainer.train_dataset = data
-                trainer.add_callback(BoundedWeights(experiment, data, scores, tokenizer, syn,
-                    frames.get('meta'), config, args.score_batch_size, stage))
+                if experiment in STEP:   # trọng số được tính trong compute_loss ở mỗi bước
+                    data.update(step_base(experiment, scores, len(syn)))
+                    trainer.step_form = STEP[experiment][1]
+                else:
+                    trainer.add_callback(BoundedWeights(experiment, data, scores, tokenizer, syn,
+                        frames.get('meta'), config, args.score_batch_size, stage))
             if experiment == 'E1':
                 # M0 already is E1's validation-best model; evaluate without a second fit.
                 selection = m0_selection
@@ -191,7 +195,8 @@ def run_dataset(args, dataset, folder):
             metrics = finish(trainer, tokenizer, frames, config, stage, dataset, True, selection,
                              test=not args.validation_only)
             write_json(stage / 'result.json', dict(dataset=dataset, train_seed=args.train_seed,
-                       experiment=experiment, method=METHODS[experiment], **metrics))
+                       experiment=experiment, method=METHODS[experiment],
+                       max_weight=trainer.max_weight if experiment in STEP else None, **metrics))
             stage.rename(folder / experiment)
             del trainer
         release_gpu()

@@ -17,10 +17,18 @@ METHODS = {
     'E6': 'static RLN + static gradient',
     'E7': 'dynamic RLN + static gradient',
     'E8': 'dynamic RLN + dynamic gradient',
+    'E9': 'RLN, L updated every step',
+    'E10': 'R*N/p, p updated every epoch',
+    'E11': 'R*N/p, p updated every step',
+    'E12': 'L only, every step',
+    'E13': 'R*L, every step',
+    'E14': 'L*N, every step',
 }
 USE_RLN = {'E3', 'E4', 'E6', 'E7', 'E8'}
 USE_GRADIENT = {'E5', 'E6', 'E7', 'E8'}
-DYNAMIC_L = {'E4', 'E7', 'E8'}
+DYNAMIC_L = {'E4', 'E7', 'E8', 'E10'}
+STEP = {'E9': ('RN', 'L'), 'E11': ('RN', 'inv'), 'E12': ('', 'L'),
+        'E13': ('R', 'L'), 'E14': ('N', 'L')}
 
 
 def gradient_scores(model, tokenizer, synthetic, reference, batch_size, config):
@@ -58,6 +66,12 @@ def initial_scores(experiments, model, tokenizer, frames, synthetic, batch_size,
         scores['G'] = gradient_scores(model, tokenizer, synthetic, frames['meta'], batch_size, config)
     return scores
 
+def step_base(experiment, scores, size):
+    """Phần tĩnh của trọng số mỗi bước: tích các điểm R, N đã chọn (bằng 1 nếu không chọn)."""
+    base = np.ones(size)
+    for key in STEP[experiment][0]:
+        base = base * scores[key]
+    return base
 
 def weight_table(experiment, scores, size, blend="relative", strength=0.5, weight_mode = "clip"):
     table = pd.DataFrame({'synthetic_index': np.arange(size)})
@@ -108,7 +122,7 @@ def weight_table(experiment, scores, size, blend="relative", strength=0.5, weigh
     if experiment in USE_RLN:
         for key in 'RLN':
             table[key] = scores[key]
-        mode = weight_mode if experiment in ('E3', 'E4') else 'clip'
+        mode = weight_mode if experiment in ('E3', 'E4', 'E10') else 'clip'
         table['Q'], base = make_weights(
             scores['R'], scores['L'], scores['N'], 0.5, 2.0, mode=mode
         )
@@ -148,6 +162,7 @@ class MutableWeights(torch.utils.data.Dataset):
     def __getitem__(self, index):
         row = dict(self.base[int(index)])
         row['weight'] = float(self.weights[int(index)])
+        row['synthetic'] = float(int(index) >= self.seed_count)
         return row
 
     def __getitems__(self, indices):
@@ -177,9 +192,10 @@ class BoundedWeights(TrainerCallback):
         epoch = int(round(state.epoch or 0)) + 1
         if epoch == self.last_epoch or (epoch > 1 and self.experiment not in DYNAMIC_L):
             return control
-        if epoch > 1:
-            self.scores['L'] = 1 - student_probabilities(model, self.tokenizer, self.synthetic,
+        if epoch > 1 or self.experiment == 'E10':
+            p = student_probabilities(model, self.tokenizer, self.synthetic,
                 self.config['dataset'], self.batch_size, self.config['max_length'])
+            self.scores['L'] = 1 / np.maximum(p, 1e-3) if self.experiment == 'E10' else 1 - p
             if self.experiment == 'E8':
                 self.scores['G'] = gradient_scores(model, self.tokenizer, self.synthetic,
                     self.meta, self.batch_size, self.config)
