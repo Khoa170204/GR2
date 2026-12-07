@@ -67,8 +67,6 @@ def fit_in_ram(trainer, patience):
 
 def test_and_save(trainer, tokenizer, frames, config, folder, dataset, selection):
     test = frames['test'][['sentence', 'label']].assign(weight=1.0)
-    # if weighted:
-    #     test['weight'] = 1.0
     data = Dataset.from_pandas(test, preserve_index=False).map(
         lambda batch: tokenizer(batch['sentence'], truncation=True,
                                 max_length=config['max_length']),
@@ -91,7 +89,7 @@ def test_and_save(trainer, tokenizer, frames, config, folder, dataset, selection
             'test_macro_f1': report['macro avg']['f1-score']}
 
 
-def finish(trainer, tokenizer, frames, config, stage, dataset, weighted, selection, test=True):
+def finish(trainer, tokenizer, frames, config, stage, dataset, selection, test=True):
     validation = trainer.evaluate()
     write_json(stage / 'validation_metrics.json', validation)
     result = {'validation_accuracy': float(validation['eval_accuracy']),

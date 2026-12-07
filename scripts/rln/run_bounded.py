@@ -38,6 +38,7 @@ def parse_args():
     parser.add_argument('--finsent-data-dir', type=Path, default=Path('data/finsent/prepared'))
     parser.add_argument('--outputs-dir', type=Path, default=Path('outputs'))
     parser.add_argument('--output-root', type=Path, default=Path('output/rln_results'))
+    parser.add_argument('--m0-cache', type=Path, help='Lưu M0 cho mỗi (dataset, train-seed): train một lần, mọi output-root sau dùng lại.')
     parser.add_argument('--validation-only', action='store_true')
     parser.add_argument('--diagnose', action='store_true',
         help='Step 0: compare gradient signals with a one-step lookahead (trains M0 only).')
@@ -139,7 +140,7 @@ def run_dataset(args, dataset, folder):
         write_json(ref, meta_hash)
         frames['meta'].to_csv(folder / 'meta_samples.csv', index=False)
 
-    m0, tokenizer, m0_selection, identity = train_m0(config, frames, folder)
+    m0, tokenizer, m0_selection, identity = train_m0(config, frames, folder, args.m0_cache)
     m0_info = folder / 'm0.json'
     if m0_info.exists() and read_json(m0_info)['fingerprint'] != identity:
         raise ValueError('This output root contains branches initialized from a different M0.')
