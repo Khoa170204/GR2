@@ -174,7 +174,7 @@ def run_dataset(args, dataset, folder):
                 selection = m0_selection
             else:
                 selection = fit_in_ram(trainer, args.patience)
-            metrics = finish(trainer, tokenizer, frames, config, stage, dataset, True, selection,
+            metrics = finish(trainer, tokenizer, frames, config, stage, dataset, selection,
                              test=not args.validation_only)
             write_json(stage / 'result.json', dict(dataset=dataset, train_seed=args.train_seed,
                        experiment=experiment, method=METHODS[experiment], **metrics))

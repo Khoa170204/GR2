@@ -65,10 +65,10 @@ def fit_in_ram(trainer, patience):
             'model_saved': False}
 
 
-def test_and_save(trainer, tokenizer, frames, config, folder, dataset, weighted, selection):
-    test = frames['test'][['sentence', 'label']].copy()
-    if weighted:
-        test['weight'] = 1.0
+def test_and_save(trainer, tokenizer, frames, config, folder, dataset, selection):
+    test = frames['test'][['sentence', 'label']].assign(weight=1.0)
+    # if weighted:
+    #     test['weight'] = 1.0
     data = Dataset.from_pandas(test, preserve_index=False).map(
         lambda batch: tokenizer(batch['sentence'], truncation=True,
                                 max_length=config['max_length']),
@@ -98,7 +98,7 @@ def finish(trainer, tokenizer, frames, config, stage, dataset, weighted, selecti
               'validation_macro_f1': float(validation['eval_f1']), **selection}
     if test:
         result.update(test_and_save(trainer, tokenizer, frames, config, stage,
-                                    dataset, weighted, selection))
+                                    dataset, selection))
     else:
         write_json(stage / 'training_history.json', trainer.state.log_history)
         write_json(stage / 'selection.json', selection)

@@ -129,7 +129,7 @@ def build_seed_trainer(args, output, frames):
         data_collator=DataCollatorWithPadding(tokenizer=tokenizer),
         compute_metrics=compute_metrics,
     )
-    return trainer, tokenizer, validation_data, tokenize, names
+    return trainer, tokenizer
 
 def fresh_model(config):
     """DistilBERT gốc, chưa học gì: khởi tạo và đóng băng giống M0 (dùng cho E5)."""

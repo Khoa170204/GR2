@@ -10,7 +10,7 @@ from training import build_seed_trainer
 
 def train_m0(config, frames, folder):
     print(f'[M0] Training on {len(frames["seed"])} seed rows: {config["dataset"]}', flush=True)
-    trainer, tokenizer, *_ = build_seed_trainer(SimpleNamespace(**config), folder, frames)
+    trainer, tokenizer = build_seed_trainer(SimpleNamespace(**config), folder, frames)
     selection = fit_in_ram(trainer, config['early_stopping_patience'])
     model = trainer.model.cpu()
     write_json(folder / 'm0_training_history.json', trainer.state.log_history)
