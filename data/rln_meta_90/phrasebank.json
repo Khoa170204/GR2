@@ -1,0 +1,379 @@
+{
+  "identity": {
+    "dataset": "phrasebank",
+    "method": "clustered",
+    "seed": 24266,
+    "per_class": 30,
+    "split_seed": 24266,
+    "inputs": {
+      "seed": "f90db4a04ce992cd75fbe3460e62ad267fe62ccb2a87ff0641c92c091a5faa98",
+      "validation": "fedbcb50a914f15a7347aaaaefc4bb4ea1908f2a7e84aca88e8df265a6a97d8f",
+      "test": "1b197c687d72838a39de777a21a54d285a9353f2817976fb1cc69b73a4d8be5f",
+      "synthetic": "903c01bf68269bf6ec6f49446c545fb436b867ec0a57b8d2413e070f82160e16",
+      "train_pool": "21b1eb873a9851a10fa0274680912a772b96aeae5c58495c8620578143aeaf66"
+    }
+  },
+  "sha256": "2e5e1b9e7577e51c245a6675f82fc65531afe9cfe40f903c00d273aa44659935",
+  "rows": [
+    {
+      "sentence": "Finnish developer and manufacturer of mobile phone chargers Salcomp Plc OMX Helsinki : SAL1V on Wednesday 19 November lowered its full-year net sales estimate .",
+      "label": 0
+    },
+    {
+      "sentence": "Finnish Bank of +àland reports its operating profit fell to EUR 4.9 mn in the third quarter of 2007 from EUR 5.6 mn in the third quarter of 2006 .",
+      "label": 0
+    },
+    {
+      "sentence": "External net sales from the printing business fell by 43.7 % , partly due to the termination of the printing contract between Ilkka-Yhtyma 's printing house I-print Oy and sector player HSS Media AB in December 2009 and the fall in printing prices .",
+      "label": 0
+    },
+    {
+      "sentence": "Comparable operating profit decreased to EUR 13.8 mn from EUR 17.1 mn in the corresponding period in 2005 .",
+      "label": 0
+    },
+    {
+      "sentence": "However , the company saw its net profit for the third quarter down to EUR 1.4 million from EUR 1.5 million for the corresponding period of 2009 .",
+      "label": 0
+    },
+    {
+      "sentence": "Managing Director 's comments : `` Net sales for the first quarter were notably lower than a year before , especially in Finland , Russia and the Baltic countries .",
+      "label": 0
+    },
+    {
+      "sentence": "down to EUR5 .9 m H1 '09 3 August 2009 - Finnish media group Ilkka-Yhtyma Oyj ( HEL : ILK2S ) said today its net profit fell 45 % on the year to EUR5 .9 m in the first half of 2009 .",
+      "label": 0
+    },
+    {
+      "sentence": "Operating loss totaled EUR 0.8 mn , compared to a profit of EUR 0.5 mn .",
+      "label": 0
+    },
+    {
+      "sentence": "( ADPnews ) - Feb 3 , 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR 46 million ( USD 64.5 m ) in the fourth quarter of 2009 from a",
+      "label": 0
+    },
+    {
+      "sentence": "In the building and home improvement trade , sales decreased by 6.3 % , totalling EUR 154.1 mn .",
+      "label": 0
+    },
+    {
+      "sentence": "Last year , 8.3 million passengers flew the airline , down 4 percent from 2007 .",
+      "label": 0
+    },
+    {
+      "sentence": "Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",
+      "label": 0
+    },
+    {
+      "sentence": "Earnings per share EPS in 2005 decreased to EUR0 .66 from EUR1 .15 in 2004 .",
+      "label": 0
+    },
+    {
+      "sentence": "Profit before taxes amounted to EUR 56.5 mn , down from EUR 232.9 mn a year ago .",
+      "label": 0
+    },
+    {
+      "sentence": "Group EBIT for the first half was EUR13 .6 m US$ 17.8 m , falling short of the EUR22 .5 m it posted for the same period of 2009 .",
+      "label": 0
+    },
+    {
+      "sentence": "The net sales decreased to EUR 49.8 million from EUR 59.9 million .",
+      "label": 0
+    },
+    {
+      "sentence": "Nokia shares hit 13.21 euros on Friday , down 50 percent from the start of the year in part because of the slow introduction of touch-screen models .",
+      "label": 0
+    },
+    {
+      "sentence": "In Finland , the city of Forssa has said it will not pay compensation to food industry companies HK Ruokatalo and Atria for the lye leak into tap water that occurred in March 2008 .",
+      "label": 0
+    },
+    {
+      "sentence": "HELSINKI Thomson Financial - Shares in Cargotec fell sharply in early afternoon trade after the cargo handling group posted a surprise drop in April-June profits , which overshadowed the large number of new orders received during the three months .",
+      "label": 0
+    },
+    {
+      "sentence": "ADP News - Apr 22 , 2009 - Finnish business information systems developer Solteq Oyj HEL : STQ1V said today its net loss widened to EUR 189,000 USD 245,000 for the first quarter of 2009 from EUR 10,000 for the same peri",
+      "label": 0
+    },
+    {
+      "sentence": "Cash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .",
+      "label": 0
+    },
+    {
+      "sentence": "Operating profit , excluding non-recurring items , totaled EUR 0.2 mn , down from EUR 0.8 mn in the corresponding period in 2006 .",
+      "label": 0
+    },
+    {
+      "sentence": "Finnish investment group Norvestia Oyj said its net profit fell to 23.5 mln euro $ 30.6 mln in 2006 from 33.5 mln euro $ 43.6 mln in 2005 .",
+      "label": 0
+    },
+    {
+      "sentence": "Operating profit margin was 8.3 % , compared to 11.8 % a year earlier .",
+      "label": 0
+    },
+    {
+      "sentence": "Pretax loss totalled EUR 162.3 mn compared to a profit of EUR 253.5 mn in 2007 .",
+      "label": 0
+    },
+    {
+      "sentence": "At this growth rate , paying off the national debt will be extremely painful .",
+      "label": 0
+    },
+    {
+      "sentence": "TietoEnator was down 1.13 pct to 18.38 , extending recent lows after last week 's second-quarter report , dealers said .",
+      "label": 0
+    },
+    {
+      "sentence": "Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",
+      "label": 0
+    },
+    {
+      "sentence": "YIT 's Baltic sales in the first three quarters of 2008 totaled 106.2 million euros , representing a drop of 29 percent year on year .",
+      "label": 0
+    },
+    {
+      "sentence": "Finnish electronics contract manufacturer Scanfil had net sales of EUR 52.2 mn in the first quarter of 2007 , down from EUR 60.1 mn a year before .",
+      "label": 0
+    },
+    {
+      "sentence": "After the transaction , Tikkurila has no powder coatings related operations .",
+      "label": 1
+    },
+    {
+      "sentence": "The acquired plant has an annual capacity of some 300,000 tonnes and most of its production is sold to domestic customers .",
+      "label": 1
+    },
+    {
+      "sentence": "The company had net sales of EUR 10.8 million in 2008 , and today has approximately 120 employees in Finland , Estonia and Poland .",
+      "label": 1
+    },
+    {
+      "sentence": "Seventy-three of those also have more extensive training in products built on the latest ArchestrA technologies , such as the Wonderware System Platform .",
+      "label": 1
+    },
+    {
+      "sentence": "Of these shares 29,659,239 are held by the Company or its group companies and the number of outstanding shares and voting rights attached to the shares thus amounts to 322,705,218 .",
+      "label": 1
+    },
+    {
+      "sentence": "Customers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems .",
+      "label": 1
+    },
+    {
+      "sentence": "The Lemminkainen Group , headquartered in Helsinki , Finland operates in all sectors of the construction industry : civil engineering , building contracting , technical building services and the building materials industry .",
+      "label": 1
+    },
+    {
+      "sentence": "Latvia 's Stockmann shopping mall is a subsidiary of Finland 's Stockmann Plc. .",
+      "label": 1
+    },
+    {
+      "sentence": "It also confirmed its earnings guidance for the whole 2009 issued in its report for the whole 2008 .",
+      "label": 1
+    },
+    {
+      "sentence": "The financial details of the transaction were not disclosed .",
+      "label": 1
+    },
+    {
+      "sentence": "The agreement includes application maintenance and support services .",
+      "label": 1
+    },
+    {
+      "sentence": "In a release on Oct. 28 , Peab said the two businesses will continue to be conducted under the brands Cliffton and Stockholm Entreprenad , both part of the Peab Group .",
+      "label": 1
+    },
+    {
+      "sentence": "Incap Corporation Stock Exchange Announcement 29 April 2010 at 1 p.m. INVITATION TO A NEWS CONFERENCE ON INCAP 'S INTERIM REPORT Q1-2010 Incap will publish its interim report for January-March 2010 on Wednesday , 5 May 2010 .",
+      "label": 1
+    },
+    {
+      "sentence": "Our customers include companies in the energy and process industry sectors , in particular .",
+      "label": 1
+    },
+    {
+      "sentence": "The group intends to relocate warehouse and office space in Loudeac and Saint Marcel to Morvillars , in the east of the country , where it already operates a hook manufacturing and distribution unit .",
+      "label": 1
+    },
+    {
+      "sentence": "In addition , the company is considering the start of production in Russia .",
+      "label": 1
+    },
+    {
+      "sentence": "Their offering also covers localisation services related to production transfer to the Finnish company 's customers that already have production in Asian market or have made the decision to transfer production there .",
+      "label": 1
+    },
+    {
+      "sentence": "Under a preliminary estimation , the technology park will measure about 50,000 square meters .",
+      "label": 1
+    },
+    {
+      "sentence": "The value of the order is around EUR 100 million .",
+      "label": 1
+    },
+    {
+      "sentence": "The contract covers the manufacturing , surface-treatment and installation of the steel structures .",
+      "label": 1
+    },
+    {
+      "sentence": "The contract is for next year .",
+      "label": 1
+    },
+    {
+      "sentence": "The Group 's turnover in 2006 was EUR 39.2 million , and operating profit was EUR 3.9 million .",
+      "label": 1
+    },
+    {
+      "sentence": "Elcoteq SE is listed on the Nasdaq OMX Helsinki Ltd. .",
+      "label": 1
+    },
+    {
+      "sentence": "Jon Risfelt has previously held operational executive positions in Europolitan , Ericsson , SAS , American Express card and travel divisions , as well as Nyman & Schultz ( CEO ) , Vodafone Sweden ( CEO ) , and Gambro Renal Products ( CEO ) .",
+      "label": 1
+    },
+    {
+      "sentence": "The investment will be worth approximately EUR 100mn .",
+      "label": 1
+    },
+    {
+      "sentence": "The transaction is expected to be finalized by Dec 2009 .",
+      "label": 1
+    },
+    {
+      "sentence": "The shares subscribed for under the stock options were registered in the Trade Register on 20 January 2011 , as of which date the new shares will establish shareholder rights .",
+      "label": 1
+    },
+    {
+      "sentence": "The firm builds components for mobile phones and other communications products .",
+      "label": 1
+    },
+    {
+      "sentence": "18:30 Dinner The conference program can also be viewed as a live audio webcast through the internet pages at www.citycon.com .",
+      "label": 1
+    },
+    {
+      "sentence": "Ixonos will finance the acquisition through a 3.8 mln euro $ 5.2 mln loan .",
+      "label": 1
+    },
+    {
+      "sentence": "A Helsinki : ELIiV today reported EPS of EUR1 .13 for 2009 , an increase over EPS of EUR1 .12 in 2008 .",
+      "label": 2
+    },
+    {
+      "sentence": "In the third quarter , net sales increased by 12 % year-on-year to EUR 159.5 million , or by 6 % at comparable currency rates growth .",
+      "label": 2
+    },
+    {
+      "sentence": "Both operating profit and net sales for the 12-month period increased , respectively from EUR10 .5 m and EUR28 .8 m , as compared to the financial year 2004 .",
+      "label": 2
+    },
+    {
+      "sentence": "Finnish cutlery and hand tools maker Fiskars Oyj Abp ( HEL : FISAS ) said today its net profit rose to EUR 24.1 million ( USD 33.6 m ) in the third quarter of 2010 from EUR 17.9 million a year earlier .",
+      "label": 2
+    },
+    {
+      "sentence": "The agreement strengthens our long-term partnership with Nokia Siemens Networks .",
+      "label": 2
+    },
+    {
+      "sentence": "Pretax profit rose to EUR 0.6 mn from EUR 0.4 mn in the corresponding period in 2005 .",
+      "label": 2
+    },
+    {
+      "sentence": "In the second quarter of 2010 , the group 's net profit rose to EUR3 .1 m from EUR2 .5 m in April-June 2009 .",
+      "label": 2
+    },
+    {
+      "sentence": "Both operating profit and net sales for the nine-month period increased , respectively by 26.6 % and 3.4 % , as compared to the corresponding period in 2006 .",
+      "label": 2
+    },
+    {
+      "sentence": "The stock rose for a third day on Tuesday bringing its three-day rise to GBX10 .50 or 1.8 % .",
+      "label": 2
+    },
+    {
+      "sentence": "Finnish financial group Aktia 's operating profit for 2009 increased to EUR 47.0 mn from EUR 6.6 mn in 2008 .",
+      "label": 2
+    },
+    {
+      "sentence": "Operating profit rose to EUR 27.8 mn from EUR 17.5 mn in 2008 .",
+      "label": 2
+    },
+    {
+      "sentence": "In December alone , the members of the Lithuanian Brewers ' Association sold a total of 20.3 million liters of beer , an increase of 1.9 percent from the sales of 19.92 million liters in December 2004 .",
+      "label": 2
+    },
+    {
+      "sentence": "Rautaruukki said construction group YIT has awarded it a 2.5 mln eur contract to supply the steel structures for a new bridge spanning the Kemijoki river in Northern Finland .",
+      "label": 2
+    },
+    {
+      "sentence": "The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .",
+      "label": 2
+    },
+    {
+      "sentence": "The company expects its net sales in 2008 to increase 5-10 % from 2007 .",
+      "label": 2
+    },
+    {
+      "sentence": "This will bring cost savings of about EUR 3mn a year .",
+      "label": 2
+    },
+    {
+      "sentence": "Finnish broadband data communication systems provider Teleste Oyj HEL : TLT1V said yesterday it returned to a net profit of EUR 2.7 million USD 3.8 m for the first nine months of 2010 versus a net loss of EUR 579,000 for the same period of 2009 .",
+      "label": 2
+    },
+    {
+      "sentence": "Net sales of Finnish food industry company L+ñnnen Tehtaat 's continuing operations increased by 13 % in 2008 to EUR 349.1 mn from EUR 309.6 mn in 2007 .",
+      "label": 2
+    },
+    {
+      "sentence": "TELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) .",
+      "label": 2
+    },
+    {
+      "sentence": "Finnish consumer packaging manufacturer Huhtamaki Oyj said it swung to a net profit of 84.1 mln euro $ 105.6 mln in the first nine months of 2006 from a net loss of 2.6 mln euro $ 3.3 mln in the same period of 2005 .",
+      "label": 2
+    },
+    {
+      "sentence": "Net interest income was EUR 39.3 mn , up from EUR 32.7 mn .",
+      "label": 2
+    },
+    {
+      "sentence": "27 January 2011 - Finnish IT solutions provider Affecto Oyj ( HEL : AFE1V ) said today it has won a EUR1 .2 m ( USD1 .6 m ) contract from state-owned Lithuanian Social Insurance Institution ( SODRA ) .",
+      "label": 2
+    },
+    {
+      "sentence": "Earnings per share ( EPS ) were EUR0 .03 , up from the loss of EUR0 .083 .",
+      "label": 2
+    },
+    {
+      "sentence": "Ruukki 's delivery volumes and selling prices showed favourable development and the company 's comparable net sales grew by 50 % year-on-year to EUR647m , CEO Sakari Tamminen said .",
+      "label": 2
+    },
+    {
+      "sentence": "Passenger volumes rose by 8.4 % in the accounting period .",
+      "label": 2
+    },
+    {
+      "sentence": "Cargotec Corporation , Press Release , August 26 , 2008 at 10 a.m. Finnish time Cargotec 's MacGREGOR business area providing marine cargo handling and offshore load handling solutions has received significant offshore crane retrofit order .",
+      "label": 2
+    },
+    {
+      "sentence": "Basware Corporation stock exchange release August 31 , 2010 at 16:25 Basware signed a large deal with an international industrial group Basware will deliver Invoice Automation solution and Connectivity Services to an international industrial group .",
+      "label": 2
+    },
+    {
+      "sentence": "According to Atria 's President and CEO Matti Tikkakoski , the company 's Swedish operations significantly improved in the first quarter .",
+      "label": 2
+    },
+    {
+      "sentence": "Return on investment was 16.6 % compared to 15.8 % in 2004 .",
+      "label": 2
+    },
+    {
+      "sentence": "Sales increased due to growing market rates and increased operations .",
+      "label": 2
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "identity": {
+    "dataset": "finsent",
+    "method": "clustered",
+    "seed": 24266,
+    "per_class": 60,
+    "split_seed": 24266,
+    "inputs": {
+      "seed": "0a5ca8e40756a04dc82c2eca4c87cda51a591d7fdbf833d88f49886ec5ec7e0a",
+      "validation": "7ba5768cdb4cf0fa34e1e3eec47b92433968f74b362fe0c71c35a2caa1541530",
+      "test": "5bee7a63354b5d4817fc7df8ce41d6cd194c8b5e73fa94eb8d3e8741caa16396",
+      "synthetic": "c5f787005100a662ef058212f91baea9f8768f701ce33c455b876e34bfa18fe7",
+      "train_pool": "d9b051be1c811b03cd3ec08382603519821959252112f6a45a0dbcb8bfa5512c"
+    }
+  },
+  "sha256": "d2b1b26973d569f513176adb01d2356cea9beea6bba31b8c0cc3670033852489",
+  "rows": [
+    {
+      "sentence": "Total revenues for the Publishing segment in 4Q were down 0.6% to $229.1 million, below our 3.4% estimated growth rate.",
+      "label": 0
+    },
+    {
+      "sentence": "As recently as January, the outlook had been for over $7.3 billion, but demand has collapsed among service providers (had been 40% of base, down 40% sequentially) and has weakened considerably in the enterprise base (down 20%) and overseas.",
+      "label": 0
+    },
+    {
+      "sentence": "Subsequently, we are also reducing our year 2000 EPS estimate by $0.05 to $1.85.",
+      "label": 0
+    },
+    {
+      "sentence": "However, given that returns on invested capital remain under pressure and likely to remain well below pre-Conrail levels, such a discount is likely not unwarranted, we believe.",
+      "label": 0
+    },
+    {
+      "sentence": "In addition, the litigation settlement is still outstanding.",
+      "label": 0
+    },
+    {
+      "sentence": "Industry contacts lead us to believe that Novellus's HDP-CVD business is facing increased pressure from Applied and that it is losing market share.",
+      "label": 0
+    },
+    {
+      "sentence": "Again, our estimate is significantly below the street consensus, most likely due to a higher than consensus loss forecast..",
+      "label": 0
+    },
+    {
+      "sentence": "Specific Investment Risks related to the Industry or Issuer The company faces challenging economic conditions.",
+      "label": 0
+    },
+    {
+      "sentence": "SG&A increased 6.1%; up 30 bp to 15.2% of sales due to higher sales and marketing expenses at Biolab and $6 million of legal expenses.",
+      "label": 0
+    },
+    {
+      "sentence": "We expect the market for PTCA products to shrink in the coming years, partly because of declining prices and partly because of lower usage rates.",
+      "label": 0
+    },
+    {
+      "sentence": "For the second quarter, earnings totaled $0.45 per share, a 20% decline from the year-ag 01 beriod and 5 cents below expectations.",
+      "label": 0
+    },
+    {
+      "sentence": "As a result, the stock could materially underperform peers if a retreat in domestic gas prices caused the group to sell off.",
+      "label": 0
+    },
+    {
+      "sentence": "While we are warming up to BAC now that a dividend cut and capital raise is behind them, we still see integration risk related to CFC and MER acquisitions, and the environment remains challenging.",
+      "label": 0
+    },
+    {
+      "sentence": "As a result, EBIT from continuing operations of $39.3MM ended 5.8% lower from the prior-year period.",
+      "label": 0
+    },
+    {
+      "sentence": "We estimate that these higher costs will chiefly affect the company's packaging and paper segments.",
+      "label": 0
+    },
+    {
+      "sentence": "Appliances, Plastics, NBC, Industrial, Lighting) will likely remain weak in 2002, reflecting a protracted economic slowdown, with revenue declines of 0-5% and profit declines between 0-10%.",
+      "label": 0
+    },
+    {
+      "sentence": "The revenue shortfall is in part because of the inventory reduction in distribution, and in part because of less demand from end customers.",
+      "label": 0
+    },
+    {
+      "sentence": "Gross margins were 50 basis points lower than expected, implying incremental margins at the low end of the company's guidance of 60-70%.",
+      "label": 0
+    },
+    {
+      "sentence": "We are cutting our 4Q03 estimate by $0.04 to $0.55, which is 2% or a penny better than the $0.54 reported a year ago, due to a charge relating to early debt retirement and lower capitalized credits that management outlined on the call (worth a penny each), and slightly higher fuel assumptions (we are going to $31/bbl in 4Q03 and $27.50/bbl for 2004).",
+      "label": 0
+    },
+    {
+      "sentence": "Specifically, Investor Services revenues reached $394 million in the third quarter, down 7.9% sequentially and 9.2% from a year ago.",
+      "label": 0
+    },
+    {
+      "sentence": "As might be expected, the secularly declining micrographics business turned in slightly negative year-over-year sales performance.",
+      "label": 0
+    },
+    {
+      "sentence": "This seems like a fairly conservative outlook in our opinion though the company did articulate a couple of factors which will contribute to ongoing MLR pressure.",
+      "label": 0
+    },
+    {
+      "sentence": "Numerous risks exist to our valuation and outlook for Xerox and, therefore, to the stock achieving or exceeding our target price.",
+      "label": 0
+    },
+    {
+      "sentence": "We expect these losses to increase in subsequent quarters as a result of further spending on two new business initiatives--benefits access and integrated care.",
+      "label": 0
+    },
+    {
+      "sentence": "We believe HON's projected revised mid-upper single digit decline in organic revenue growth in 2009 could still prove overly optimistic despite the company's recent revenue growth reduction for 2009 after 2Q09.",
+      "label": 0
+    },
+    {
+      "sentence": "As far as we can tell, the company has yet to make any progress in this direction.",
+      "label": 0
+    },
+    {
+      "sentence": "Management believes that inadequate staffing/labor scheduling, poor manager cooking decisions, and difficulty forecasting demand have been the culprits behind periodic shortfalls in product supply.",
+      "label": 0
+    },
+    {
+      "sentence": "Within MD&D, Cypher sales were well below expectations notwithstanding increased supply, and we expect things to remain challenging given the Cordis FDA warning letter and increased competition in drug-eluting stents.",
+      "label": 0
+    },
+    {
+      "sentence": "against a tough 14% prior year comparison and a negative 3% impact from a calendar shift.",
+      "label": 0
+    },
+    {
+      "sentence": "SG&A delevered 40 bps as a percentage of sales due to the weak comp.",
+      "label": 0
+    },
+    {
+      "sentence": "Operating margins of 8.2% was in-line with our expectations, and represented a 160 bp y/y decline due to negative prior-year pricing and raw material inflation that more than offset the impact of recent price hikes.",
+      "label": 0
+    },
+    {
+      "sentence": "We believe significant technical issues persist or this current deal would not have occurred.",
+      "label": 0
+    },
+    {
+      "sentence": "We are reducing our target price to $141 from $143 due to lost cash.",
+      "label": 0
+    },
+    {
+      "sentence": "Offsetting the stronger controls business will be a weaker North American interior business, which is expected to see revenue decline by 3% - 5%, and post a contraction in operating margin.",
+      "label": 0
+    },
+    {
+      "sentence": "Verizon's DSL penetration has also lagged (along with Qwest's) well behind that of AT&T and BellSouth.",
+      "label": 0
+    },
+    {
+      "sentence": "Overall international comps fell 1% in the quarter.",
+      "label": 0
+    },
+    {
+      "sentence": "For the full year 2003, total sales declined 1.3% to $12.2bn with ID and comp store sales coming in at -0.7%.",
+      "label": 0
+    },
+    {
+      "sentence": "That said, there are some near term headwinds that we will monitor over the next several quarters.",
+      "label": 0
+    },
+    {
+      "sentence": "The editorial alleges that subpoenaed documents dated July 5, 2000 show that Merck failed to report three (3) myocardial infarctions that took place in patients taking Vioxx during the study.",
+      "label": 0
+    },
+    {
+      "sentence": "Earnings were hit by higher operating expenses and lower net investment income.",
+      "label": 0
+    },
+    {
+      "sentence": "We believe risks to achieving our 12-month price target include softness in North American and/or global demand, further material cost pressure (given exposure to auto), integration or restructuring mishaps, a tighter or costlier M&A environment, and/or an unwillingness on the part of investors to pay a richer multiple for ITW's blend of automotive and construction end markets..",
+      "label": 0
+    },
+    {
+      "sentence": "Management also indicated the current pricing environment is not likely to improve in 2008 and could continue into 2009.",
+      "label": 0
+    },
+    {
+      "sentence": "The company continued to suffer from volume declines in Japan and Korea, and faced significant price pressure in these markets as well as China.",
+      "label": 0
+    },
+    {
+      "sentence": "Gross margins decreased to 33.9% from 37.7% in F3Q.",
+      "label": 0
+    },
+    {
+      "sentence": "Looking at the company's incentive compensation structure, there is clearly a bias towards sales and EPS growth, with little regard for ROIC or operating margin expansion.",
+      "label": 0
+    },
+    {
+      "sentence": "We estimate a 30 basis point increase in the SG&A expense ratio to 40.9% for the year due to increased depreciation and amortization, increased advertising expenditures, costs associated with Little Switzerland and higher insurance costs.",
+      "label": 0
+    },
+    {
+      "sentence": "The result of this is that the acquiring company tends to underperform its peers at least temporarily.",
+      "label": 0
+    },
+    {
+      "sentence": "From the numbers laid out in Figures 4 and other comments made by AMD and Intel, - Overall Revenue and Unit Share Shift o AMD said that adding its numbers to what Intel reported, it concluded that total worldwide microprocessor shipments were down about 9% sequentially in the March quarter.",
+      "label": 0
+    },
+    {
+      "sentence": "The y/y decline was driven by the decline in sales and gross margins and, to a lesser degree, an increase in SG&A expense.",
+      "label": 0
+    },
+    {
+      "sentence": "This is because Aetna's management has steadfastly refuted any suggestions that intensifying premium competition or rising medical costs will negatively impact the company's near term outlook or long-term 15% EPS growth target.",
+      "label": 0
+    },
+    {
+      "sentence": "The high expense burden has put a significant strain on the carriers' profitability, and we expect 4Q99 results will be well below current \"Street\" expectations.",
+      "label": 0
+    },
+    {
+      "sentence": "The stock looks poised to open at $47 and, given the magnitude of the miss, we see downside to roughly $45..",
+      "label": 0
+    },
+    {
+      "sentence": "from 43.5% a year ago driven by a decline in wireline margins.",
+      "label": 0
+    },
+    {
+      "sentence": "As the rest of the Coke system is forced to upgrade its execution capabilities, the easy market share pickings for PBG in Mexico are limited.",
+      "label": 0
+    },
+    {
+      "sentence": "additional recovery strategies if performance has deteriorated as we believe it to have.",
+      "label": 0
+    },
+    {
+      "sentence": "Management currently estimates its tax rate to be in the 33-34% range in FY2005, higher on a year over year basis.",
+      "label": 0
+    },
+    {
+      "sentence": "Net, net we go back to our supply and demand model and still come away with the view that there is a distinct possibility that vendors are accumulating inventory well ahead of demand due to the long lead times associated with the company's MSM products, and if demand doesn't come, there is a good chance 1x MSM shipments could miss expectations in the December and/or March quarters.",
+      "label": 0
+    },
+    {
+      "sentence": "Selling, general, and administrative expenses rose 8%, mainly as a result of incremental spending related to the Sydney Olympics and the European soccer championships.",
+      "label": 0
+    },
+    {
+      "sentence": "Sales in ladies' and men's apparel were below last year..",
+      "label": 0
+    },
+    {
+      "sentence": "This $16.2 million increase in the provision was caused by various factors including: the charge-off of the remaining amount outstanding on the unsecured loan to Enron Corp.; a partial charge-off on another large commercial loan; and the migration of certain loans to weaker rated credit categories brought on by the prolonged economic downturn..",
+      "label": 0
+    },
+    {
+      "sentence": "Sixteen development and five exploration wells are planned in 2001..",
+      "label": 1
+    },
+    {
+      "sentence": "*PE and yield based on closing share price of US$8.54 from 19/07/2002.",
+      "label": 1
+    },
+    {
+      "sentence": "Most notably, in 2006, our EPS estimate is adjusted from $1.61 to $1.69.",
+      "label": 1
+    },
+    {
+      "sentence": "On the product front, the company plans to introduce additional value-oriented sales builders (along the lines of Why Pay More, P'zone and Mia), add relevant new products (i.e., grilled chicken, breakfast and beverage platforms) and expand on recent launches (i.e., Fruitista Freeze and Tuscani pastas).",
+      "label": 1
+    },
+    {
+      "sentence": "In the latest quarter it was 45% compared with 55% for BP.",
+      "label": 1
+    },
+    {
+      "sentence": "Moreover, we look for the company to continue to spend about $100 million per quarter on share repurchases.",
+      "label": 1
+    },
+    {
+      "sentence": "The company is likely to target acquisitions in international small package business and freight forwarding.",
+      "label": 1
+    },
+    {
+      "sentence": "While this remains true for the credit card, home equity lending, and auto finance lending parts of the business, it is less so for traditional banking.",
+      "label": 1
+    },
+    {
+      "sentence": "Currently, the shares are trading at 20x times our CY06 earnings and the consensus CY07 earnings.",
+      "label": 1
+    },
+    {
+      "sentence": "Our published estimate of $0.63 included $0.02 from the discontinued operations, so the quarter was in line with our expectations.",
+      "label": 1
+    },
+    {
+      "sentence": "Net charge-offs were $275 million or 1.05% of average loans compared to $141 million in the prior quarter or 0.57%.",
+      "label": 1
+    },
+    {
+      "sentence": "The Company also continues to increase local TV station VOD content in several markets to broadcast news, local sports and other programming just a few minutes after the original airing.",
+      "label": 1
+    },
+    {
+      "sentence": "Year to date free cash flow (inclusive of receipts from CNG) totals $4.05 billion.",
+      "label": 1
+    },
+    {
+      "sentence": "Overall, 1) the FDA does not appear to be in a hurry to pull this small ($70 million) drug from the U.S. market and that 2) the company is not exposed to any meaningful legal liability, in our view.",
+      "label": 1
+    },
+    {
+      "sentence": "Our price target assumes the stock trades at a 20% relative P/E discount to the overall market.",
+      "label": 1
+    },
+    {
+      "sentence": "Owns 40% of Cingular, the largest US wireless operator..",
+      "label": 1
+    },
+    {
+      "sentence": "EPS estimates are pro forma and exclude one-time items, stock-based com pensation, and amortization of goodwill and intangibles..",
+      "label": 1
+    },
+    {
+      "sentence": "Prior to that, he served as vice president and corporate controller in addition to presiding as treasurer and head of mergers and acquisitions at NCR.",
+      "label": 1
+    },
+    {
+      "sentence": "The industry is dominated by proprietary pipelines, owned and operated by the major oil companies.",
+      "label": 1
+    },
+    {
+      "sentence": "We estimate international markets represent 40% of sales for Black & Decker, 20% for Masco, 16% for USG (though half of this is from Canada) and 15% for Mohawk.",
+      "label": 1
+    },
+    {
+      "sentence": "This product is to undergo a standard 12-month review, and the company reaffirmed that it is still on track for a 2Q03 launch.",
+      "label": 1
+    },
+    {
+      "sentence": "Valuation More interesting to us than the company's near-term earnings result is its valuation.",
+      "label": 1
+    },
+    {
+      "sentence": "The company did not hold a conference call in conjunction with the release; however, the company will report first quarter results on Wednesday, September 17th before the market opens, with a conference call to follow at 11:00 am ET..",
+      "label": 1
+    },
+    {
+      "sentence": "We calculate incremental margins in the quarter were roughly 13%..",
+      "label": 1
+    },
+    {
+      "sentence": "This is especially true, given that worldwide automotive.",
+      "label": 1
+    },
+    {
+      "sentence": "What to expect going into this first year with the acquisition is new advertising, converting to Clorox systems, and into fiscal 2000 launching new products.",
+      "label": 1
+    },
+    {
+      "sentence": "Management estimates that currency will contribute approximately $90 million in sales to F3Q04, or 4% to sales growth.",
+      "label": 1
+    },
+    {
+      "sentence": "Sales for 2000 are estimated at over $500 million, led by Quadrant.",
+      "label": 1
+    },
+    {
+      "sentence": "The Company will continue discussions with the FDA.",
+      "label": 1
+    },
+    {
+      "sentence": "The company's future acquisition activities should be the largest source of growth in cash available for distribution to shareholders, but management plans to supplement acquisitions with strategies to grow internally.",
+      "label": 1
+    },
+    {
+      "sentence": "Phase II results showed that high doses of Zovant reduced mortality by nearly 40%, in a small, U.S.-based, tightly-controlled clinical trial.",
+      "label": 1
+    },
+    {
+      "sentence": "Year 2: benchmark prices of $24.75/bbl ($21.78/bbl realized) and $4.25/Mcf ($3.49/Mcf realized).",
+      "label": 1
+    },
+    {
+      "sentence": "On a full-year basis, this translates into approximately $0.04 in additional earnings per share, assuming a 34% tax rate.",
+      "label": 1
+    },
+    {
+      "sentence": "As part of a broad review of our financial models we are updating our estimates.",
+      "label": 1
+    },
+    {
+      "sentence": "that it is \"pulling forward\" some of the restructuring initiatives incorporated within its three year restructuring plan..",
+      "label": 1
+    },
+    {
+      "sentence": "In the following subsections, we analyze each component of the following income statement and its relevance to the bottom line..",
+      "label": 1
+    },
+    {
+      "sentence": "We peg the U.S. market at approximately 2,000 patients annually.",
+      "label": 1
+    },
+    {
+      "sentence": "In an acquisition, the company could be valued between $59-63 per share, in our opinion.",
+      "label": 1
+    },
+    {
+      "sentence": "Longer-term, Tiffany believes there is room for 100 regular size stores in the U.S. plus another 70 in the smaller store format for a total of 170 stores, more than double the current number.",
+      "label": 1
+    },
+    {
+      "sentence": "Company Description Biogen Idec develops, manufactures, and commercializes therapeutics for autoimmune diseases and cancer.",
+      "label": 1
+    },
+    {
+      "sentence": "The company attempts to provide a one-stop-shop for enterprise software, including database, application server, business applications and professional services.",
+      "label": 1
+    },
+    {
+      "sentence": "For calendar 2004 and 2005, we are forecasting revenue and EPS of $348 million/$0.32 and $423 million/$0.43, respectively.",
+      "label": 1
+    },
+    {
+      "sentence": "owing to higher investment spending (amount not disclosed but total 4Q04 expenses up $400 mil.",
+      "label": 1
+    },
+    {
+      "sentence": "LT Debt/Total Capitalization Book Value/Share 19% $70.85.",
+      "label": 1
+    },
+    {
+      "sentence": "Our 2005 target price is $98, implying a P/E multiple of 13.7x our 2005 EPS estimate of $7.16.",
+      "label": 1
+    },
+    {
+      "sentence": "Given the composition of earnings from this division, we are not anticipating that this $150MM EBITDA business will achieve a high multiple (we assume 4x to 5x EBITDA).",
+      "label": 1
+    },
+    {
+      "sentence": "Additionally, the company produces disposable suction canisters and liners, suction tubing ventilator circuits, and stainless steel instruments and related products.",
+      "label": 1
+    },
+    {
+      "sentence": "But it also gave us the sense that exports to international markets may taper as pricing rises to that level..",
+      "label": 1
+    },
+    {
+      "sentence": "We believe the cost of a new wireless subscriber, DTH subscriber etc.",
+      "label": 1
+    },
+    {
+      "sentence": "Management did point out that there were several one time incentive payments included in this number.",
+      "label": 1
+    },
+    {
+      "sentence": "As a percentage of net revenues, this line item represented 3.4% in 1Q00, compared with 2.9% in 1Q99 and 4.0% in the fourth quarter.",
+      "label": 1
+    },
+    {
+      "sentence": "As a result, there is much less individual product competition than is evident in microprocessors or memory IC-s.",
+      "label": 1
+    },
+    {
+      "sentence": "These groups are Consumer Services, Equipment, Mid-Market Financing, Specialized Financing and Specialty Insurance.",
+      "label": 1
+    },
+    {
+      "sentence": "However, these estimates do not contemplate additional special items or.",
+      "label": 1
+    },
+    {
+      "sentence": "The complaint alleged anti-competitive effects from the settlement of patent lawsuits between.",
+      "label": 1
+    },
+    {
+      "sentence": "We believe that this trend is now reflected in the price of the stock.",
+      "label": 1
+    },
+    {
+      "sentence": "This line could be expanded to 300 Mbpd for an estimated $700 million with the addition of more pumping stations and other facilities.",
+      "label": 1
+    },
+    {
+      "sentence": "The chart below summarizes the changes in pricing for stores..",
+      "label": 1
+    },
+    {
+      "sentence": "(See Chart 1.) Overall, we forecast a growth rate of 12% for the two-year period ending in 1999 and an 8% growth rate for 2000..",
+      "label": 1
+    },
+    {
+      "sentence": "The endpoints for the trial will include 30-day MACE, 9month TLR, TVR and TVF, as well as 8-month angiographic and IVUS follow-up.",
+      "label": 1
+    },
+    {
+      "sentence": "Unlike during past ballot initiatives, the tobacco industry, under the leadership of Philip Morris USA and Reynolds, has mounted aggressive campaigns in various states to defeat the proposals.",
+      "label": 2
+    },
+    {
+      "sentence": "Inventory growth is in good shape going into the first quarter.",
+      "label": 2
+    },
+    {
+      "sentence": "Management thinks it can improve average unit retail through a combination of mix and more assortment in the better and best vs. good categories.",
+      "label": 2
+    },
+    {
+      "sentence": "Looking at the sources of revenues, the strongest growth came from Productivity Applications and Developer, which rose 48% Y/Y to $2.93B (51% of total) on the back of Office 2000 and the channel accounting change.",
+      "label": 2
+    },
+    {
+      "sentence": "We expect international to contribute approximately 22% of incremental EPS growth over the next five years (see Exhibit 2).",
+      "label": 2
+    },
+    {
+      "sentence": "UST 4Q results: Better premium growth, cost-cutting.",
+      "label": 2
+    },
+    {
+      "sentence": "Revenue increased 7% Y/Y to $244.3 million, in-line with consensus and our estimate.",
+      "label": 2
+    },
+    {
+      "sentence": "The company's cash flow is impressive and the balance sheet is strong, in our view.",
+      "label": 2
+    },
+    {
+      "sentence": "We believe that the company can further leverage its overhead in the second half of the fiscal year if volumes improve.",
+      "label": 2
+    },
+    {
+      "sentence": "It is possible that ROK's strong prospects are already fully reflected in its share price.",
+      "label": 2
+    },
+    {
+      "sentence": "Gilead's overall prescription share volume has increased substantially compared to that of GlaxoSmithKline, its archrival in the reverse transcriptase inhibitor (RTI) market.",
+      "label": 2
+    },
+    {
+      "sentence": "In our view, Countrywide will warrant a premium valuation and as such we would peg the forward PE multiple range at 10.8x-11.7x or a price range of $49-$53.",
+      "label": 2
+    },
+    {
+      "sentence": "We believe Micron's disciplined approach to Capex/Opex and improving.",
+      "label": 2
+    },
+    {
+      "sentence": "Net of capex, 4Q free cash flows were $867m, up significantly from $248m a year ago.",
+      "label": 2
+    },
+    {
+      "sentence": "These numbers suggest two years of roughly 15% earnings growth.",
+      "label": 2
+    },
+    {
+      "sentence": "Net product sales of $449 million, up 75% year over year, were slightly higher than our estimate of $394 million, due to better-than-expected sales of Betaseron for multiple sclerosis, TOBI for cystic fibrosis, the Menjugate vaccine, Procleix for blood screening, and royalty revenue.",
+      "label": 2
+    },
+    {
+      "sentence": "During the quarter, the company repurchased approximately $500 million of common stock.",
+      "label": 2
+    },
+    {
+      "sentence": "All told, we think that this action can add several hundred basis points to the division's margin by early 2004.",
+      "label": 2
+    },
+    {
+      "sentence": "That said, the company has proven adept at integrating past acquisitions..",
+      "label": 2
+    },
+    {
+      "sentence": "We expect the strong sales trends to continue in February.",
+      "label": 2
+    },
+    {
+      "sentence": "Excluding these gains, the Company would have met the consensus estimate of $0.62 per share..",
+      "label": 2
+    },
+    {
+      "sentence": "This holds the (still theoretical) promise of improved efficacy or possibly even disease modification.",
+      "label": 2
+    },
+    {
+      "sentence": "Operating margin improved significantly to 15.1% in the quarter from 1.3% last year and 8.4% last quarter.",
+      "label": 2
+    },
+    {
+      "sentence": "Investors seem to be pricing in both a smooth transition period and a positive long-term view of the new larger company..",
+      "label": 2
+    },
+    {
+      "sentence": "In addition, we have raised our 2003 EPS estimate to $7.10 from $7.05 per share, and initiated a preliminary 2004 estimate of $7.95 per share.",
+      "label": 2
+    },
+    {
+      "sentence": "Operating margin trends and prospects, however, are very encouraging, and we see strong upside potential to this metric.",
+      "label": 2
+    },
+    {
+      "sentence": "The reality is that these companies control the customer and thus have pricing power.",
+      "label": 2
+    },
+    {
+      "sentence": "We expect a relatively stable net interest margin, good fee income growth from remaining businesses, and tight expense control to drive results for National City in 2007 and 2008.",
+      "label": 2
+    },
+    {
+      "sentence": "The proposed MediaOne deal accelerates even more AT&T's de-emphasis of traditional circuit-switched telephony in proportion to the overall AT&T growth story.",
+      "label": 2
+    },
+    {
+      "sentence": "The company also expects to file for FDA approval in the 2005-2006 time frame.",
+      "label": 2
+    },
+    {
+      "sentence": "New products and DSD execution drove sales growth.",
+      "label": 2
+    },
+    {
+      "sentence": "The more important data from this release are the trends and between better sales, consistent gross margin and very good expense leverage, those looked promising Domestic comparable store sales were a very strong 15.1%, beating our expectations of 10%ish.",
+      "label": 2
+    },
+    {
+      "sentence": "Our FY05 estimate reflects $3.73B in revenue and a 150bp operating margin expansion to 20.0%.",
+      "label": 2
+    },
+    {
+      "sentence": "Also, the formerly sluggish individual and group life and health business is showing improved signs of growth with 29% growth in specialty benefits sales as group dental and vision sales soared.",
+      "label": 2
+    },
+    {
+      "sentence": "Given these statements, it appears that growth is likely to accelerate, and as such we are comfortable with our 20% growth estimate in earned premiums for 2002.",
+      "label": 2
+    },
+    {
+      "sentence": "Additionally, new products round out the catalysts for growth..",
+      "label": 2
+    },
+    {
+      "sentence": "Tapping into the exploding demand for content delivery over the internet, we believe the company can show revenue and earnings growth in excess of 30% for the next several years.",
+      "label": 2
+    },
+    {
+      "sentence": "Both worldwide beverage and snack volumes were up 4% and overall revenue grew 6% as a result of solid pricing/mix impact from all of PepsiCo's businesses.",
+      "label": 2
+    },
+    {
+      "sentence": "We believe that Amgen's commercial operations demonstrate low risk for future earnings and retain significant growth opportunities going forward.",
+      "label": 2
+    },
+    {
+      "sentence": "As an independent company making decisions that do not need to support a flagging long distance business of a larger wireline operator, we believe the company is in a position to grow aggressively and manage its business in a highly competitive market.",
+      "label": 2
+    },
+    {
+      "sentence": "We continue to rate the stock an Outperform, and recommend purchasing shares at current levels.",
+      "label": 2
+    },
+    {
+      "sentence": "Outside of the U.S., the company's drilling activity continues to get the job done as Far East natural gas volumes rose 8% sequentially and 4% over last year.",
+      "label": 2
+    },
+    {
+      "sentence": "Reflecting the higher estimates, we are raising our price target slightly from $75 to $80, a multiple of 43x our 2001 EPS estimate.",
+      "label": 2
+    },
+    {
+      "sentence": "In addition, we believe it positions AMD very favorably against Intel (INTC, $20.59, Hold, Disclosures: B, G).",
+      "label": 2
+    },
+    {
+      "sentence": "Management noted that it has recently revamped its sales and service model and that momentum in improving.",
+      "label": 2
+    },
+    {
+      "sentence": "Revenue grew 4%, to $2.40 billion (versus $2.30 billion), and exceeded our $2.25 billion expectation due to better sales across all four segments.",
+      "label": 2
+    },
+    {
+      "sentence": "We View Dell as a Unique, Ultra-Efficient \"Channel,\" Not Just a PC Maker In our view, a primary source of Dell's power flows from the fact that the company represents more than simply a PC maker, but more correctly a unique and ultra-efficient product and services \"channel.\" To date, the fact that PCs, and increasingly enterprise systems, have become more commoditized, has thereby played directly into this strength.",
+      "label": 2
+    },
+    {
+      "sentence": "Total revenues grew by approximately $89.4 million in Q1, an increase of 3.2% from the sequential quarter.",
+      "label": 2
+    },
+    {
+      "sentence": "International Sales Increased 13.7%; Earnings Rose 17.5%.",
+      "label": 2
+    },
+    {
+      "sentence": "We are reiterating our Buy rating on the stock with a $90 price target.",
+      "label": 2
+    },
+    {
+      "sentence": "The Qtera acquisition will enhance Nortel's dominant position in OC-192 optical networking..",
+      "label": 2
+    },
+    {
+      "sentence": "This was partially offset by lower interest expense.",
+      "label": 2
+    },
+    {
+      "sentence": "Still a Drag We expect to see con't improvement in credit quality and market sensitive revenues in the near term.",
+      "label": 2
+    },
+    {
+      "sentence": "Operating EPS was $0.91, which beat both our estimate and consensus by a penny.",
+      "label": 2
+    },
+    {
+      "sentence": "Activity levels are accelerating on the back of recent acquisitions at the Deep Basin project area (175 wells next year versus 145 this year) and Viking-Kinsella (where production has doubled this year).",
+      "label": 2
+    },
+    {
+      "sentence": "The improvement reflects better product mix combined with lower fixed costs.",
+      "label": 2
+    },
+    {
+      "sentence": "Recently, however, the company has also been able to begin to develop new customers in many higher-growth overseas markets which it previously hadn't supplied.",
+      "label": 2
+    },
+    {
+      "sentence": "The improvement was driven by lower interest expense on a reduced debt load as well as by higher interest income rates earned on investments, despite lower yr/yr balances.",
+      "label": 2
+    },
+    {
+      "sentence": "Despite a 17% y/y increase in marketing expense, TJX posted solid improvement in its.",
+      "label": 2
+    },
+    {
+      "sentence": "Better-than-expected earnings resulted from the upside in revenues, which rose 19% year-over-year to $10.15 billion, beating the Street's $9.74 billion estimate and management's $9.7 billion-$9.8 billion guidance.",
+      "label": 2
+    }
+  ]
+}

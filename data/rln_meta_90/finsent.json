@@ -1,0 +1,379 @@
+{
+  "identity": {
+    "dataset": "finsent",
+    "method": "clustered",
+    "seed": 24266,
+    "per_class": 30,
+    "split_seed": 24266,
+    "inputs": {
+      "seed": "0a5ca8e40756a04dc82c2eca4c87cda51a591d7fdbf833d88f49886ec5ec7e0a",
+      "validation": "7ba5768cdb4cf0fa34e1e3eec47b92433968f74b362fe0c71c35a2caa1541530",
+      "test": "5bee7a63354b5d4817fc7df8ce41d6cd194c8b5e73fa94eb8d3e8741caa16396",
+      "synthetic": "c5f787005100a662ef058212f91baea9f8768f701ce33c455b876e34bfa18fe7",
+      "train_pool": "d9b051be1c811b03cd3ec08382603519821959252112f6a45a0dbcb8bfa5512c"
+    }
+  },
+  "sha256": "06825925ba771a730c3a9e28eb7a9f0c5c14f8f262652d89d2028087d5c8e273",
+  "rows": [
+    {
+      "sentence": "We expect similar issues might be raised with regard to CERA..",
+      "label": 0
+    },
+    {
+      "sentence": "The company is guiding to a further 5% sequential decline in revenues, disappointing those who were expecting the company to guide revenues up, signaling a bottom in the semiconductor cycle.",
+      "label": 0
+    },
+    {
+      "sentence": "Subsequently, we are also reducing our year 2000 EPS estimate by $0.05 to $1.85.",
+      "label": 0
+    },
+    {
+      "sentence": "Additionally, we have lowered our forecast for 2004 and believe consensus estimates may likely be lowered as well.",
+      "label": 0
+    },
+    {
+      "sentence": "Risks include economic sensitivity, exposure to worldwide cycles in automotive production, inability to recover commodity cost increases in the North American.",
+      "label": 0
+    },
+    {
+      "sentence": "Pharmaceutical Sales Were Below Our Expectation In Q1.",
+      "label": 0
+    },
+    {
+      "sentence": "Financial Highlights Excluding $69 million from the partial sale of the company' Ieasing portfolio, sales s increased 14.7% from last year' $3.7 billion to $4.3 billion, slightly below our $4.3 s billion estimate.",
+      "label": 0
+    },
+    {
+      "sentence": "The economy was cited as the culprit and Gateway indicated that it isn't planning on things getting much better in 1H01.",
+      "label": 0
+    },
+    {
+      "sentence": "LOWERING ESTIMATE: We are lowering our 2003 earnings estimate by $0.05 to $1.65 to reflect the higher share dilution.",
+      "label": 0
+    },
+    {
+      "sentence": "The full-year loss ratio now looks headed for around 6.30%, or 0.30-0.40% above our earlier expectation.",
+      "label": 0
+    },
+    {
+      "sentence": "Sales fell 2% excluding a $17M benefit from a weaker dollar.",
+      "label": 0
+    },
+    {
+      "sentence": "Operating margins of 8.2% was in-line with our expectations, and represented a 160 bp y/y decline due to negative prior-year pricing and raw material inflation that more than offset the impact of recent price hikes.",
+      "label": 0
+    },
+    {
+      "sentence": "Counter intuitively, while we have tweaked production up (<1%) and lowered total per unit operating costs by a nickel, our estimates are down slightly for the year on interest and ARO..",
+      "label": 0
+    },
+    {
+      "sentence": "The company' operations are highly dependent on Medicare and managed care plans for reimbursements and could therefore be subject to pricing pressures, which could negatively impact margins..",
+      "label": 0
+    },
+    {
+      "sentence": "We believe any future collapses are likely the result of management retirements, geographic convergence or bank affiliate underperformance.",
+      "label": 0
+    },
+    {
+      "sentence": "The decline in gross margins was attributable to a number of factors:.",
+      "label": 0
+    },
+    {
+      "sentence": "Also, as with any acquisition related story, investors need to be aware of inherent integration risks.",
+      "label": 0
+    },
+    {
+      "sentence": "However, an unfavorable ruling could result in liquidation, leaving creditors with little or nothing and probably resulting in a flood of lawsuits.",
+      "label": 0
+    },
+    {
+      "sentence": "Management's guidance is significantly below our previous $2.10 estimate and consensus of about $1.90.",
+      "label": 0
+    },
+    {
+      "sentence": "Investment Conclusion: We are lowering our rating on Capital One to Hold from Buy based upon valuation and an outlook for declining long-term margins.",
+      "label": 0
+    },
+    {
+      "sentence": "We believe that it is clear that the wireless market in North America will not support the current competitive landscape.",
+      "label": 0
+    },
+    {
+      "sentence": "Risks that may impede the achievement of our price target include: If economic conditions were to deteriorate, thereby slowing consumer spending, our sales growth assumptions might not materialize and merchandise markdowns and SG&A pressure could increase, placing at risk our earnings estimates and our price target.",
+      "label": 0
+    },
+    {
+      "sentence": "The competition for aftermarket revenues has escalated even further as product differentiation has diminished.",
+      "label": 0
+    },
+    {
+      "sentence": "After baking in minority interest and equity from affiliates, we're left with a net loss from continuing operations of around $23 million, or $0.15 per share.",
+      "label": 0
+    },
+    {
+      "sentence": "Trends actually worsened in 3Q02 and are unlikely to reverse in 4Q02.",
+      "label": 0
+    },
+    {
+      "sentence": "In the third quarter 2003, new annualized premium sales grew a meager 1.0%, which pales against double-digit growth through 2002 and is the worst result in years.",
+      "label": 0
+    },
+    {
+      "sentence": "Incorporating a more aggressive AMD ramp at Dell than we had previously anticipated, we are lowering our Intel estimates to an 11% YoY revenue decline and $0.80, vs. our prior estimates of a 10% YoY revenue decline and $0.81.",
+      "label": 0
+    },
+    {
+      "sentence": "We are lowering our one-year price target to $65 (from $70) and maintaining our Market Perform rating until the economic outlook improves.",
+      "label": 0
+    },
+    {
+      "sentence": "Specifically, Investor Services revenues reached $394 million in the third quarter, down 7.9% sequentially and 9.2% from a year ago.",
+      "label": 0
+    },
+    {
+      "sentence": "Challenges with billing and other service related issues at Xerox, as well as all the adverse publicity about that vendor's long term viability, have contributed to the change of heart.",
+      "label": 0
+    },
+    {
+      "sentence": "Based on our conversations with company sources, we believe it is likely that management continues to increase consumer pricing for at least another year..",
+      "label": 1
+    },
+    {
+      "sentence": "Although we don't have data from all the companies in our universe, we anticipate this figure to be in-line with the group average..",
+      "label": 1
+    },
+    {
+      "sentence": "(See Chart 1.) Overall, we forecast a growth rate of 12% for the two-year period ending in 1999 and an 8% growth rate for 2000..",
+      "label": 1
+    },
+    {
+      "sentence": "The shares are trading at 6.3x our calendar 2006 EBITDA estimate, well above the group median of 4.9x (+29%).",
+      "label": 1
+    },
+    {
+      "sentence": "We calculate incremental margins in the quarter were roughly 13%..",
+      "label": 1
+    },
+    {
+      "sentence": "Creating New Brands and Entering New Markets Colorific is a new brand created by Sanford to address the juvenile writing instrument market, which is about an $800 million market at retail in the U.S. The category is dominated by the Crayola brand of Binney & Smith, which is a subsidiary of Hallmark.",
+      "label": 1
+    },
+    {
+      "sentence": "For 2003, we are in-line with management's guidance of $0.17 to $0.19 per Mcfe.",
+      "label": 1
+    },
+    {
+      "sentence": "On a full-year basis, this translates into approximately $0.04 in additional earnings per share, assuming a 34% tax rate.",
+      "label": 1
+    },
+    {
+      "sentence": "The company is likely to target acquisitions in international small package business and freight forwarding.",
+      "label": 1
+    },
+    {
+      "sentence": "We believe a final decision on a broader rollout will be made by 2Q05.",
+      "label": 1
+    },
+    {
+      "sentence": "It is American Standard's largest segment, contributing 60.3% of revenues and 77.0% of profits in 2006..",
+      "label": 1
+    },
+    {
+      "sentence": "We would continue to focus on cash flow for valuation purposes for Symantec post the completion of the merger..",
+      "label": 1
+    },
+    {
+      "sentence": "In addition the company is making significant investment in the Barnett Shale (Fort Worth Basin), as one of the core growth assets (Exhibit 4 & Exhibit 5)..",
+      "label": 1
+    },
+    {
+      "sentence": "Our 2005 target price is $98, implying a P/E multiple of 13.7x our 2005 EPS estimate of $7.16.",
+      "label": 1
+    },
+    {
+      "sentence": "We maintain our Market Perform rating on LOW shares..",
+      "label": 1
+    },
+    {
+      "sentence": "The company also generates revenues from installation services, and commissions from third-party electronic retailing and from other services, such as providing businesses with data connectivity and networked applications.",
+      "label": 1
+    },
+    {
+      "sentence": "Overall, 1) the FDA does not appear to be in a hurry to pull this small ($70 million) drug from the U.S. market and that 2) the company is not exposed to any meaningful legal liability, in our view.",
+      "label": 1
+    },
+    {
+      "sentence": "No change to EPS estimates on near-term business or acquisition.",
+      "label": 1
+    },
+    {
+      "sentence": "This product is to undergo a standard 12-month review, and the company reaffirmed that it is still on track for a 2Q03 launch.",
+      "label": 1
+    },
+    {
+      "sentence": "In an acquisition, the company could be valued between $59-63 per share, in our opinion.",
+      "label": 1
+    },
+    {
+      "sentence": "CIP draws in hundreds of device manufacturers, thus facilitating interoperability with the Logix Integrated architecture.",
+      "label": 1
+    },
+    {
+      "sentence": "During the quarter, the company also generated $1.2 billion flow from operations while investing $283 million in capital expenditures, including $88 million for retail.",
+      "label": 1
+    },
+    {
+      "sentence": "ENDEAVOR III is a randomized trial evaluating the safety and efficacy of the Endeavor drug-eluting stent versus Johnson & Johnson's Cypher.",
+      "label": 1
+    },
+    {
+      "sentence": "These figures are basically in line with our estimates of fiscal fourth-quarter 1999 estimates of revenue of $335.0 million, digital set-top box sales of 165,000 units, and EPS of $0.28, and our 2000 EPS estimates of $1.20.",
+      "label": 1
+    },
+    {
+      "sentence": "Owns 40% of Cingular, the largest US wireless operator..",
+      "label": 1
+    },
+    {
+      "sentence": "Europe, South America, and Asia equally split another 24% of the market.",
+      "label": 1
+    },
+    {
+      "sentence": "Additionally, while our consultants expect that uptake might be somewhat impacted by bone marrow transplant, they also anticipate that the drug would be used in the Hurler patients even in the absence of clinical data in that population at this time.",
+      "label": 1
+    },
+    {
+      "sentence": "Prior to that, he served as vice president and corporate controller in addition to presiding as treasurer and head of mergers and acquisitions at NCR.",
+      "label": 1
+    },
+    {
+      "sentence": "Most notably, in 2006, our EPS estimate is adjusted from $1.61 to $1.69.",
+      "label": 1
+    },
+    {
+      "sentence": "Exhibit 2: Quarterly Income Statement, 2001-2005E.",
+      "label": 1
+    },
+    {
+      "sentence": "Stock Thoughts/Valuation Though the company has a number of new products in the pipeline (drug-eluting stents, artificial discs) that should drive strong top-line growth, we believe that the main driver of the stock at this point is a reacceleration in the U.S. implantable defibrillator market.",
+      "label": 2
+    },
+    {
+      "sentence": "Driving these results is the dramatic increase in Central and Eastern Europe, and especially in Russia where sales increased 70% in 2003 to $240 million and the operating margin of 35% is reportedly still climbing.",
+      "label": 2
+    },
+    {
+      "sentence": "Operating margin improved significantly to 15.1% in the quarter from 1.3% last year and 8.4% last quarter.",
+      "label": 2
+    },
+    {
+      "sentence": "As we have highlighted, this sober management is going to do what shareholders want, and a significant buyback has started, $588m worth this quarter.",
+      "label": 2
+    },
+    {
+      "sentence": "UST 4Q results: Better premium growth, cost-cutting.",
+      "label": 2
+    },
+    {
+      "sentence": "As in the past, we expect the company to provide a range for top line growth.",
+      "label": 2
+    },
+    {
+      "sentence": "We are not changing our published 2005 EPS estimate of $8.60 at this time, but our analysis indicates that our estimate is very conservative and likely to prove too low.",
+      "label": 2
+    },
+    {
+      "sentence": "These data points are running well ahead of management's guidance of modest improvement in credit quality in 2004, especially given the expectation that the bulk of receivables seasoning in the year is expected to be centered in superprime accounts, which should have a substantially lower impact on charge-offs..",
+      "label": 2
+    },
+    {
+      "sentence": "Better-than-expected earnings resulted from the upside in revenues, which rose 19% year-over-year to $10.15 billion, beating the Street's $9.74 billion estimate and management's $9.7 billion-$9.8 billion guidance.",
+      "label": 2
+    },
+    {
+      "sentence": "Reiterate our Buy rating We based our $81 target price on 1.50 times projected 1Q'08 book, which is at a slight discount to the average of 1.6 over the past 10 years.",
+      "label": 2
+    },
+    {
+      "sentence": "We continue to rate the stock an Outperform, and recommend purchasing shares at current levels.",
+      "label": 2
+    },
+    {
+      "sentence": "On the 4Q07 earnings call, new CEO Jeff Bewkes gave a strategic overview focusing on three initiatives: (1) improve operating performance: this will include cutting corporate costs by 15% (annual run rate savings of $50 million) and streamlining costs at the Newline studios; (2) having the right businesses: TWX announced it has started a formal discussion with TWC over its 84% ownership stake in cable and said it will divide the AOL business into two separate units (access and ad); (3) managing the balance sheet: management wants to maintain healthy leverage (3.0x) and also generate return for shareholders..",
+      "label": 2
+    },
+    {
+      "sentence": "Revenue grew 4%, to $2.40 billion (versus $2.30 billion), and exceeded our $2.25 billion expectation due to better sales across all four segments.",
+      "label": 2
+    },
+    {
+      "sentence": "But we think there is a volume trade off that will overwhelm the lower price and thinner margin, producing robust profit growth over the next few years.",
+      "label": 2
+    },
+    {
+      "sentence": "Our FY05 estimate reflects $3.73B in revenue and a 150bp operating margin expansion to 20.0%.",
+      "label": 2
+    },
+    {
+      "sentence": "This was partially offset by lower interest expense.",
+      "label": 2
+    },
+    {
+      "sentence": "The more important data from this release are the trends and between better sales, consistent gross margin and very good expense leverage, those looked promising Domestic comparable store sales were a very strong 15.1%, beating our expectations of 10%ish.",
+      "label": 2
+    },
+    {
+      "sentence": "The company's cash flow is impressive and the balance sheet is strong, in our view.",
+      "label": 2
+    },
+    {
+      "sentence": "Outside of the U.S., the company's drilling activity continues to get the job done as Far East natural gas volumes rose 8% sequentially and 4% over last year.",
+      "label": 2
+    },
+    {
+      "sentence": "Management noted that it has recently revamped its sales and service model and that momentum in improving.",
+      "label": 2
+    },
+    {
+      "sentence": "The company sees particular strength in the Asia/Pacific and European regions and aims to further strengthen its network of international distribution partners in those areas.",
+      "label": 2
+    },
+    {
+      "sentence": "Adjusted for this, first quarter sales grew 11% from a year ago.",
+      "label": 2
+    },
+    {
+      "sentence": "The compound has received fast-tract status from the FDA, and Genzyme claims that it has intellectual property protection until 2020, with new patents pending..",
+      "label": 2
+    },
+    {
+      "sentence": "Investors seem to be pricing in both a smooth transition period and a positive long-term view of the new larger company..",
+      "label": 2
+    },
+    {
+      "sentence": "...And A Near Term Increase In Operating Efficiency.",
+      "label": 2
+    },
+    {
+      "sentence": "In total, operating income increased 16.2% to $169.1 million ├»┬┐┬╜ $2.4 million above our estimates.",
+      "label": 2
+    },
+    {
+      "sentence": "While we are revising our estimate to the high end of their guidance, this quarter's results suggest there could be further upside to results, above their guidance.",
+      "label": 2
+    },
+    {
+      "sentence": "MetLife views this as a significant opportunity to grow sales through their existing customer base at considerably lower cost..",
+      "label": 2
+    },
+    {
+      "sentence": "We also expect to hear a lot about IBM's middleware strategy that we view as a very attractive business for IBM.",
+      "label": 2
+    },
+    {
+      "sentence": "However the co had lower opex which at $179m was $11m below our estimate mainly due to lower stock comp.",
+      "label": 2
+    }
+  ]
+}

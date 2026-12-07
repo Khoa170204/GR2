@@ -1,0 +1,739 @@
+{
+  "identity": {
+    "dataset": "twitter",
+    "method": "clustered",
+    "seed": 24266,
+    "per_class": 60,
+    "split_seed": 24266,
+    "inputs": {
+      "seed": "29a2e5c10aba6dda82811a16cd908bb1dad87c392282ba03adb0c676ec60207b",
+      "validation": "06279c0e96144700c3b4ec55184e42ac30bac536018e2a3f50d474919d0e8f47",
+      "test": "53ccec807fc1dcedb404620051fd79979477cea4a5c0f580bff1b725fb57812d",
+      "synthetic": "1964165068f5436a128a1f2e66e129957ba821896fb89d8d768da2a6e7c3e327",
+      "train_pool": "8ff3be2bcb47b71d2896b288b0d591e45f1814343cad93ab3d0e8383b89f461d"
+    }
+  },
+  "sha256": "6989afce44dfb661ba212b6870c8acdf61f200a65d856e425f71453d6f5def03",
+  "rows": [
+    {
+      "sentence": "KL, CBAY among premarket losers",
+      "label": 0
+    },
+    {
+      "sentence": "The Dow just gave up nearly all of its 940-point gain as stock-market rally stumbles headed into the close https://t.co/NHS6o1CYRp",
+      "label": 0
+    },
+    {
+      "sentence": "Canada Goose Cuts Forecast on Coronavirus Impact, Shares Plunge",
+      "label": 0
+    },
+    {
+      "sentence": "Hedge Funds Aren’t Crazy About Hutchison China MediTech Limited (HCM) Anymore",
+      "label": 0
+    },
+    {
+      "sentence": "Energy Down After Coronavirus-Case Estimate Revision -- Energy Roundup #economy #MarketScreener… https://t.co/VUfTEliqBC",
+      "label": 0
+    },
+    {
+      "sentence": "$XLU - XLU Weekly: The Relief Rally From 43.44s Stalls At 58.09s. https://t.co/0QF67WMAAr #investing #markets #economy",
+      "label": 0
+    },
+    {
+      "sentence": "Lackluster U.S. retail sales cast shadow on fourth-quarter economic growth",
+      "label": 0
+    },
+    {
+      "sentence": "ATyr Pharma down 4% premarket after pricing equity offering",
+      "label": 0
+    },
+    {
+      "sentence": "Stocks are plummeting. Fortunately for you, @JimCramer is here to break it all down: https://t.co/1mWoCg5j3S https://t.co/vzGsLact9Z",
+      "label": 0
+    },
+    {
+      "sentence": "Credit Suisse faces £68m lawsuit from banker arrested in Romania https://t.co/fHtmKazqwv",
+      "label": 0
+    },
+    {
+      "sentence": "Woodward ~6% post Q4 earnings miss",
+      "label": 0
+    },
+    {
+      "sentence": "Walmart Inc.’s Jet subsidiary is ending its fresh-food delivery business just a year after introducing the service… https://t.co/MpzLxKX3cW",
+      "label": 0
+    },
+    {
+      "sentence": "$F - Ford's Value Has Tanked: Recovery Looks Poor. https://t.co/cLVJUCwNbt #economy #stocks #markets",
+      "label": 0
+    },
+    {
+      "sentence": "Home Depot cuts 2019 forecast after sales miss, shares drop",
+      "label": 0
+    },
+    {
+      "sentence": "Toyota keeps China plant output stopped through February 16 as virus hits supply, logistics",
+      "label": 0
+    },
+    {
+      "sentence": "Tech Down As Traders Hedge On US-China Deal Prospects -- Tech Roundup #economy #MarketScreener… https://t.co/PDK1Scf0jM",
+      "label": 0
+    },
+    {
+      "sentence": "What went wrong at Tesla's Cybertruck launch? Hear from Bloomberg's Ed Ludlow @EdLudlow who was there https://t.co/chEHrylNx7",
+      "label": 0
+    },
+    {
+      "sentence": "Oil drops after U.S. inventory data https://t.co/IDCJ372Mjb https://t.co/hSyzKTVifN",
+      "label": 0
+    },
+    {
+      "sentence": "$GME - GameStop -15% as sales evaporate https://t.co/vY8yNu0ddk",
+      "label": 0
+    },
+    {
+      "sentence": "Kohl's Q3 adj. EPS 74 cents; FactSet consensus 86 cents",
+      "label": 0
+    },
+    {
+      "sentence": "Mitek Systems stock price target cut to $11 from $14 at Benchmark",
+      "label": 0
+    },
+    {
+      "sentence": "Europe's banks were only halfway through cleaning up more than $1 trillion of loans that turned sour in the last cr… https://t.co/a5XeRxCEVl",
+      "label": 0
+    },
+    {
+      "sentence": "$ADMP - Adamis Pharma -61% on FDA's Zimhi rejection https://t.co/JgCdMtpiZO",
+      "label": 0
+    },
+    {
+      "sentence": "Intelsat lower after Morgan Stanley target cut",
+      "label": 0
+    },
+    {
+      "sentence": "The euro-area economy came close to a halt in November as the steep decline in manufacturing spread further into se… https://t.co/PKMjM0loEx",
+      "label": 0
+    },
+    {
+      "sentence": "ICYMI: Transport for London said Uber $UBER was not \"fit and proper\" to hold an operating license in London after a… https://t.co/6KXYb2e38V",
+      "label": 0
+    },
+    {
+      "sentence": "Aurora Cannabis stock slides 16% premarket",
+      "label": 0
+    },
+    {
+      "sentence": "Stocks Are Going Nowhere as Hope for a China Trade Deal Wavers - Barron's",
+      "label": 0
+    },
+    {
+      "sentence": "Hanesbrands Q4 sales down 1% to $1.75 bln; FactSet consensus $1.75 bln",
+      "label": 0
+    },
+    {
+      "sentence": "The New York Fed's March survey of consumer expectations showed \"a substantial deterioration in financial and econo… https://t.co/jKdqGTgCm9",
+      "label": 0
+    },
+    {
+      "sentence": "Boeing deliveries halved in first eleven months of 2019 https://t.co/aNHnf3f89F https://t.co/LHeC37Q814",
+      "label": 0
+    },
+    {
+      "sentence": "S&P 500 down 0.2%; Nasdaq Composite down 0.3%",
+      "label": 0
+    },
+    {
+      "sentence": "Gasoline futures tumbled 17% to touch 50 cents a gallon for the first time since 2001 https://t.co/VesDJKIBVZ",
+      "label": 0
+    },
+    {
+      "sentence": "TJX's stock falls 1.3% premarket ahead of Q3 results",
+      "label": 0
+    },
+    {
+      "sentence": "Hedge Funds Are Selling InVitae Corporation (NVTA)",
+      "label": 0
+    },
+    {
+      "sentence": "The longer coronavirus dents China's industrial output, the bigger the risk to global supply chains https://t.co/xz44XU5LQy",
+      "label": 0
+    },
+    {
+      "sentence": "WeWork Layoffs: 10 Things to Know About the Upcoming Job Cuts",
+      "label": 0
+    },
+    {
+      "sentence": "Disney+ accounts are getting hacked, sold for $3: RPT",
+      "label": 0
+    },
+    {
+      "sentence": "This economic trend could revive recession fears",
+      "label": 0
+    },
+    {
+      "sentence": "$AQST - Aquestive readies equity offering; shares down 7% after hours https://t.co/mTUhau6lCg",
+      "label": 0
+    },
+    {
+      "sentence": "LRAD EPS misses by $0.01, misses on revenue",
+      "label": 0
+    },
+    {
+      "sentence": "Canada's economy could end up being the big loser as a rail strike drags on https://t.co/aGYaQzTAD8",
+      "label": 0
+    },
+    {
+      "sentence": "Becton Dickinson downgraded to sector weight from overweight at KeyBanc Capital",
+      "label": 0
+    },
+    {
+      "sentence": "Bank of America sees demand surge for paycheck protection loans https://t.co/6feALqK8zN",
+      "label": 0
+    },
+    {
+      "sentence": "Facing Catastrophe: Loss Of Working Hours To Equal 195m Full-Time Jobs According To UN Agency https://t.co/JUs99JOK5t",
+      "label": 0
+    },
+    {
+      "sentence": "Stock Market Update: Futures slip from record highs in front of January employment report",
+      "label": 0
+    },
+    {
+      "sentence": "Casper Sleep stock down 12% on second day of trading, falls below IPO issue price",
+      "label": 0
+    },
+    {
+      "sentence": "Oil ends at its lowest level in more than a year as U.S. prices sink below $50 https://t.co/RcsR6VD6eg",
+      "label": 0
+    },
+    {
+      "sentence": "$AIF - Apollo Tactical Income Fund cuts dividend by 9% https://t.co/BvblFTtyWK",
+      "label": 0
+    },
+    {
+      "sentence": "Hedge Funds Are Dumping Ocwen Financial Corporation (OCN)",
+      "label": 0
+    },
+    {
+      "sentence": "$SCANX: Gapping down https://t.co/hv5ZhR20Ye",
+      "label": 0
+    },
+    {
+      "sentence": "New York hits Juul with a lawsuit",
+      "label": 0
+    },
+    {
+      "sentence": "Stocks close lower after trade creates choppy session https://t.co/hPyxj3JKNg by @heidi_chung https://t.co/NKyMcIcpE2",
+      "label": 0
+    },
+    {
+      "sentence": "U.S. shale gas investors brace for write-downs amid price plunge https://t.co/r1cBgB4u2P https://t.co/SRyl3mtQ6Y",
+      "label": 0
+    },
+    {
+      "sentence": "Gold Edges Lower With Investors Eyeing Economic Data #Silver #Stock #MarketScreener https://t.co/7goZcHKZGW https://t.co/9oGCWjeq0J",
+      "label": 0
+    },
+    {
+      "sentence": "Wells Fargo Downgrades Netflix $NFLX to Underperform but sees as a takeover target. NFLX could get acquired: NFLX i… https://t.co/vuNpYwRDSg",
+      "label": 0
+    },
+    {
+      "sentence": "Indonesia is grappling with surging garlic prices as the coronavirus spurs fears over supply disruptions in China https://t.co/63v9j4DRPS",
+      "label": 0
+    },
+    {
+      "sentence": "Macy's Q3 same-store sales down 3.5%",
+      "label": 0
+    },
+    {
+      "sentence": "The last time Chinese stocks performed this poorly, the country was in the middle of a massive market meltdown https://t.co/Kzt3Uj0m4Y",
+      "label": 0
+    },
+    {
+      "sentence": "Amazon sues U.S. over loss of Pentagon cloud deal to Microsoft https://t.co/LkW7j36pGn",
+      "label": 0
+    },
+    {
+      "sentence": "$CODX - Co-Diagnostics up 36% on coronavirus test sales https://t.co/9n04iW4k0X",
+      "label": 1
+    },
+    {
+      "sentence": "Selvaag Bolig ASA Just Beat Earnings Expectations: Here's What Analysts Think Will Happen Next",
+      "label": 1
+    },
+    {
+      "sentence": "Another day, another set of record highs. The S&P 500 closed up 0.6% and the Nasdaq closed up 1%, both reaching all… https://t.co/rlAsF0U3WR",
+      "label": 1
+    },
+    {
+      "sentence": "$RNWK - RealNetworks CEO Rob Glaser to invest into the Company; shares +12% https://t.co/siiVT5GEvh",
+      "label": 1
+    },
+    {
+      "sentence": "Kemet EPS beats by $0.10, beats on revenue",
+      "label": 1
+    },
+    {
+      "sentence": "BJ's Wholesale Q3 same-store sales up 1.1%; FactSet consensus up 2.0%",
+      "label": 1
+    },
+    {
+      "sentence": "Boeing started at buy with $375 stock price target at Benchmark",
+      "label": 1
+    },
+    {
+      "sentence": "RECAP 11/22 TRUMPSAYS: China deal is coming along very well Live Breaking trading news https://t.co/yChRCoaR8v",
+      "label": 1
+    },
+    {
+      "sentence": "Ebay shares jump 3% premarket",
+      "label": 1
+    },
+    {
+      "sentence": "Hedge Funds Have Never Been This Bullish On Century Casinos, Inc. (CNTY)",
+      "label": 1
+    },
+    {
+      "sentence": "We have been following $PGNY closely all week; added it to our Buy Alert list on Tuesday. Today it's ripping to new… https://t.co/BFM1RLzOjG",
+      "label": 1
+    },
+    {
+      "sentence": "Gold Price Forecast – Gold Markets Rally Into The Weekend",
+      "label": 1
+    },
+    {
+      "sentence": "McDonald's could be the key to $1 billion in sales for Beyond Meat, UBS says https://t.co/Yszf0Gfz93 by @heidi_chung https://t.co/ToTuDKhmBI",
+      "label": 1
+    },
+    {
+      "sentence": "The global economy and earnings will stabilize in 2020, allowing riskier assets to flourish even with central banks… https://t.co/pWimpjtCke",
+      "label": 1
+    },
+    {
+      "sentence": "$ENDV - Endonovo up 35% on SofPulse collaboration https://t.co/rawjiFBbti",
+      "label": 1
+    },
+    {
+      "sentence": "JUST IN: For the first time since January, orders for Boeing’s troubled 737 Max airplanes incrementally rose last m… https://t.co/myUZbIwzbP",
+      "label": 1
+    },
+    {
+      "sentence": "U.S. Hiring Strengthened in November, Fueling Expansion -- Update #economy #MarketScreener https://t.co/FeceVHW5ph https://t.co/pJFvqEaRrP",
+      "label": 1
+    },
+    {
+      "sentence": "$TEVA (+4.8% pre) Teva Pharma (TEVA), Generics Makers Said to be in Talks to End U.S. Probes - Bloomberg $ENDP… https://t.co/chTtUdguRt",
+      "label": 1
+    },
+    {
+      "sentence": "Total beats quarterly forecasts, lifts dividends despite low oil price",
+      "label": 1
+    },
+    {
+      "sentence": "$CGC - Canopy Growth +4% premarket on new cannabis license for Smiths Falls facility https://t.co/FYvMKq9dAf",
+      "label": 1
+    },
+    {
+      "sentence": "$W (+4.9% pre) BofA Securities Upgrades Wayfair (W) to Buy https://t.co/HZ6qUNSeSE",
+      "label": 1
+    },
+    {
+      "sentence": "Oil and gold rise after a U.S. airstrike in Baghdad killed a top Iranian commander -Asian stocks including Hong Ko… https://t.co/G5FSqO7cRr",
+      "label": 1
+    },
+    {
+      "sentence": "Tech Up As Investors Rush Back To Speculative Areas -- Tech Roundup #economy #MarketScreener https://t.co/vUfDnoUN55 https://t.co/l5Vwg7aqmy",
+      "label": 1
+    },
+    {
+      "sentence": "Broadcom stock price target raised to $361 vs. $322 at SunTrust Robinson Humphrey",
+      "label": 1
+    },
+    {
+      "sentence": "Stocks climb to record high on China deal optimism https://t.co/GY4gNyoRQg https://t.co/xysKixvIfh",
+      "label": 1
+    },
+    {
+      "sentence": "$SUMRX: European Markets Update: DAX +4.1%, FTSE +3.8%, CAC +3.1% https://t.co/omtaBGt6RV",
+      "label": 1
+    },
+    {
+      "sentence": "$GM - Morgan Stanley sees GM doubling in bull case scenario https://t.co/uNK2xzGQuq",
+      "label": 1
+    },
+    {
+      "sentence": "Hedge Funds Have Never Been More Bullish On BioSpecifics Technologies Corp. (BSTC)",
+      "label": 1
+    },
+    {
+      "sentence": "ChartTrader's recent $YMm0 short took off for a +700 pt gain in less than 30 minutes. Learn more and #tradesmarter… https://t.co/1JiBaAV8ji",
+      "label": 1
+    },
+    {
+      "sentence": "$ICPT: Intercept Pharma announces FDA acceptance of New Drug Application for obeticholic acid seeking accelerated... https://t.co/31L0KiSWEZ",
+      "label": 1
+    },
+    {
+      "sentence": "Tesla $TSLA with 1400 January 2022 $1280 calls bought to open $33.50 to $36 for around $5M And with that, I am off... https://t.co/uiJ0iHFoUw",
+      "label": 1
+    },
+    {
+      "sentence": "Fourth-quarter U.S. productivity rises 1.4%",
+      "label": 1
+    },
+    {
+      "sentence": "Stock Market Update: Stocks up, but off highs, as trade headlines heat up",
+      "label": 1
+    },
+    {
+      "sentence": "$JAN $LIVX $ANAB - MDCO, TIF among premarket gainers https://t.co/vVWcviZn0v",
+      "label": 1
+    },
+    {
+      "sentence": "Apellis Pharmaceuticals, Inc. (APLS) Climbs 3.23% Today: Breaking Down The Root Causes - Find News",
+      "label": 1
+    },
+    {
+      "sentence": "Feb. gold climbs $8.90, or 0.6%, to settle at $1,481.20/oz",
+      "label": 1
+    },
+    {
+      "sentence": "Nasdaq hits new high https://t.co/psOTjgfYkw",
+      "label": 1
+    },
+    {
+      "sentence": "Total tops Q4 earnings outlook as production climbs 8%",
+      "label": 1
+    },
+    {
+      "sentence": "$SNAP - Loop turns bullish on Snap ad growth https://t.co/TekdZS48et",
+      "label": 1
+    },
+    {
+      "sentence": "Caladrius Bio up 14% premarket on positive CLBS16 data",
+      "label": 1
+    },
+    {
+      "sentence": "CNA +6.8% after dividend boost, Q4 beat",
+      "label": 1
+    },
+    {
+      "sentence": "Wall Street bounces back from a steep sell-off. Here's what to expect next (via @TradingNation) https://t.co/aPilBCa4u3",
+      "label": 1
+    },
+    {
+      "sentence": "Here's how Tesla stock swings 18% higher, trader says $TSLA (via @TradingNation) https://t.co/yqzfmfwbGP",
+      "label": 1
+    },
+    {
+      "sentence": "Conditions for stock picking are improving as shares of big U.S. companies have begun to diverge https://t.co/Xrl2GkXhyW",
+      "label": 1
+    },
+    {
+      "sentence": "Jan. WTI oil up $1.25, or 2.1%, to $60.43/bbl",
+      "label": 1
+    },
+    {
+      "sentence": "Energy Up Ahead Of Exxon Earnings -- Energy Roundup #economy #MarketScreener https://t.co/jVOrgnxqff https://t.co/kdZ4Hep8kI",
+      "label": 1
+    },
+    {
+      "sentence": "$RAPT: BMO Capital Markets starts at Outperform",
+      "label": 1
+    },
+    {
+      "sentence": "Musk suggests Tesla has 187,000 orders for Cybertruck - tweet #ElonMusk #baron #MarketScreener… https://t.co/cFon5dnm1m",
+      "label": 1
+    },
+    {
+      "sentence": "January jobs report: Economy adds 225,000 payrolls, unemployment rate ticks up to 3.6%",
+      "label": 1
+    },
+    {
+      "sentence": "Barclays analysts says Uber and Lyft are well-positioned to achieve profitability https://t.co/emLga0CBm1",
+      "label": 1
+    },
+    {
+      "sentence": "$AMC - AMC Entertainment rallies after big Frozen 2 weekend https://t.co/mJNeMgGkIB",
+      "label": 1
+    },
+    {
+      "sentence": "October Housing Starts Maintain Solid Upward Trend",
+      "label": 1
+    },
+    {
+      "sentence": "$TALKX: Market Briefing: Market still riding hope of COVID-19 plateauing https://t.co/P3bUqinQVx",
+      "label": 1
+    },
+    {
+      "sentence": "$SCANX: Mid cap notable movers of interest -- Kohl's (KSS) advances off of recent lows https://t.co/ZM3fmCoLx5",
+      "label": 1
+    },
+    {
+      "sentence": "GBP/USD Price Forecast – British Pound Rallies After Election Results",
+      "label": 1
+    },
+    {
+      "sentence": "Model N upgraded to overweight from neutral at JPMorgan, price target raised to $36 from $30",
+      "label": 1
+    },
+    {
+      "sentence": "U.S. consumer sentiment rose to a 7-month high https://t.co/l43zdgFJRW",
+      "label": 1
+    },
+    {
+      "sentence": "$USO $XLE $OIL - OPEC+ confirms deeper oil production cut; crude oil jumps https://t.co/UCQIZjimV9",
+      "label": 1
+    },
+    {
+      "sentence": "This winning stock-market bet was soured by the coronavirus crisis, and now it's setting up for a rebound https://t.co/tjOKF3LpJ5",
+      "label": 1
+    },
+    {
+      "sentence": "STOCKS NOW: - Dow up 120.52 points - Nasdaq up 4 - S&P up 5.91 https://t.co/8LMPTUNXex",
+      "label": 1
+    },
+    {
+      "sentence": "Are You Invested In These 3 Mutual Fund Misfires? - February 07, 2020",
+      "label": 2
+    },
+    {
+      "sentence": "JUST RELEASED: Our newest #EconFocus looks at our fear of #recession. Could our expectations about the economy be s... https://t.co/DMi9fgdNBx",
+      "label": 2
+    },
+    {
+      "sentence": "$A - Agilent Q4 2019 Earnings Preview https://t.co/vq1J1JWZHB",
+      "label": 2
+    },
+    {
+      "sentence": "$DSWL - Deswell Industries goes ex-dividend tomorrow https://t.co/J9brt9z18J",
+      "label": 2
+    },
+    {
+      "sentence": "Eudonet annonce un chiffre d’affaires récurrent en hausse de 32% pour l’année 2019",
+      "label": 2
+    },
+    {
+      "sentence": "Highlight: The Fed has launched an unprecedented round of asset purchases. \"The idea here is the Federal Reserve is… https://t.co/9J31vhPbUG",
+      "label": 2
+    },
+    {
+      "sentence": "News Highlights : Top Energy News of the Day #WTI #Stock #MarketScreener https://t.co/RiLauQuR28 https://t.co/5KV7DAp5ws",
+      "label": 2
+    },
+    {
+      "sentence": "$RILY - B. Riley prices upsized $115M offering of notes https://t.co/d3pnx2m1Xm",
+      "label": 2
+    },
+    {
+      "sentence": "Despite OPEC+ deal collapse, Saudi oil exports yet to rise-sources https://t.co/cDreUaBtVo https://t.co/t7lYA6uwxq",
+      "label": 2
+    },
+    {
+      "sentence": "LUXURY PURCHASE: French conglomerate LVMH is close to a deal to buy Tiffany & Co. for more than $16 billion https://t.co/E4ndLmMNHu",
+      "label": 2
+    },
+    {
+      "sentence": "Did Service Corporation International's (NYSE:SCI) Share Price Deserve to Gain 96%?",
+      "label": 2
+    },
+    {
+      "sentence": "Novartis has agreed to buy Medicines Co. in a $6.8 billion deal https://t.co/CLYLXTAIhr",
+      "label": 2
+    },
+    {
+      "sentence": "Pentagon chief fires Navy secretary over SEAL controversy https://t.co/NqHe2XkKpS https://t.co/Y38ROjVRzT",
+      "label": 2
+    },
+    {
+      "sentence": "CBS and Viacom to close merger on Dec. 4 https://t.co/V6yhhhQkOu https://t.co/mG8Ri2LR71",
+      "label": 2
+    },
+    {
+      "sentence": "Welcome back, Wall Street! @JimCramer and @byKatherineRoss are breaking down all the latest on the markets and the… https://t.co/lzJSAKAv7s",
+      "label": 2
+    },
+    {
+      "sentence": "Dividend Challenger Highlights: Week Of November 24. Read more and get updates on any stock!… https://t.co/lWJleEYJjb",
+      "label": 2
+    },
+    {
+      "sentence": "$COMDX: Metals Settlement Prices https://t.co/hmvmSd73Gc",
+      "label": 2
+    },
+    {
+      "sentence": "Trade talks with China have been “intense,” Larry Kudlow says. “This is a very important matter.”… https://t.co/8eaEWzP3do",
+      "label": 2
+    },
+    {
+      "sentence": "Ford and McDonalds are teaming up to create car parts out of coffee beans https://t.co/HZOpOUPKJh",
+      "label": 2
+    },
+    {
+      "sentence": "Total S.A. EPS beats by $0.16, misses on revenue",
+      "label": 2
+    },
+    {
+      "sentence": "The Fed plans to lend directly to companies outside the banking system. Former Fed Governor Narayana Kocherlakota s… https://t.co/WIJjtKBYJD",
+      "label": 2
+    },
+    {
+      "sentence": "A few things to watch heading into the holiday week: https://t.co/85MmEqaSmS",
+      "label": 2
+    },
+    {
+      "sentence": "$XLE: Sector Briefing: Energy https://t.co/rN4haqh9N9",
+      "label": 2
+    },
+    {
+      "sentence": "EU governments ratchet up demands ahead of contentious talks about the bloc's post-Brexit relationship with the U.K. https://t.co/cOeGWcHRjD",
+      "label": 2
+    },
+    {
+      "sentence": "India's Paytm raises $1 billion in fresh funding #economy #MarketScreener https://t.co/jsVtGdJvN3 https://t.co/g4fPvXDbrB",
+      "label": 2
+    },
+    {
+      "sentence": "Hong Kong’s protests: Inside the PolyU siege https://t.co/uV3oO7kAGw",
+      "label": 2
+    },
+    {
+      "sentence": "Air pollution is affecting Australia's east coast because of the smoke coming from the #NSWFires bushfires.… https://t.co/GEBbTfamjO",
+      "label": 2
+    },
+    {
+      "sentence": "Edited Transcript of MSG earnings conference call or presentation 8-Nov-19 3:00pm GMT",
+      "label": 2
+    },
+    {
+      "sentence": "Boris Johnson and Jeremy Corbyn have radically different visions for the UK. What are their policies on Brexit, the… https://t.co/fRewRgZOj1",
+      "label": 2
+    },
+    {
+      "sentence": "Source Capital declares $0.25 dividend",
+      "label": 2
+    },
+    {
+      "sentence": "Stocks making the biggest moves midday: Amazon, IBM, Delta, Luckin & more https://t.co/ApOoJc0VDJ",
+      "label": 2
+    },
+    {
+      "sentence": "Amazon seeks testimony from Trump in cloud contract appeal https://t.co/0j1Ud0cX5L",
+      "label": 2
+    },
+    {
+      "sentence": "Green Plains Partners Reports Fourth Quarter and Full Year 2019 Financial Results https://t.co/Z6dgpRbycs",
+      "label": 2
+    },
+    {
+      "sentence": "Babcock International Group reports 1H results",
+      "label": 2
+    },
+    {
+      "sentence": "Pioneers of Value Investing Are Trying to See If It’s Dead",
+      "label": 2
+    },
+    {
+      "sentence": "What Kind Of Shareholder Owns Most SAExploration Holdings, Inc. (NASDAQ:SAEX) Stock?",
+      "label": 2
+    },
+    {
+      "sentence": "General Electric names Maersk CFO Carolina Dybeck Happe as its new CFO https://t.co/gfPLu09xuW",
+      "label": 2
+    },
+    {
+      "sentence": "Friday Humor: Democratic Candidates Clash Over Most Effective Plan To Destroy Economy https://t.co/PY6FPtrzbi",
+      "label": 2
+    },
+    {
+      "sentence": "Is Alnylam Stock a Good Buy Now?",
+      "label": 2
+    },
+    {
+      "sentence": "$PLMR - Palomar Holdings (PLMR) Investor Presentation - Slideshow. Get more info on Seeking Alpha:… https://t.co/4E7LREWtAm",
+      "label": 2
+    },
+    {
+      "sentence": "M&A Monday: Charles Schwab to buy TD Ameritrade https://t.co/MF0tOYzLjI https://t.co/bwWCGuIzCY",
+      "label": 2
+    },
+    {
+      "sentence": "Coronavirus update: 213 dead, more countries recommending against China travel https://t.co/RtrA43JXJg",
+      "label": 2
+    },
+    {
+      "sentence": "What Top Shareholders Said in Run Up to Credit Suisse CEO Ouster",
+      "label": 2
+    },
+    {
+      "sentence": "Here are the biggest stories from Bloomberg News today https://t.co/cDxh17g9ul",
+      "label": 2
+    },
+    {
+      "sentence": "Encision reports Q3 results",
+      "label": 2
+    },
+    {
+      "sentence": "At the heart of Prince Mohammed’s economic reforms, the IPO was at one time seen as a mechanism to raise $100bn fro… https://t.co/2coXulCDMe",
+      "label": 2
+    },
+    {
+      "sentence": "Boeing unveils largest version of its embattled 737 Max plane, despite crisis https://t.co/khaAnu5uPW",
+      "label": 2
+    },
+    {
+      "sentence": "Icade : Investor Presentation - November 2019 #Icade #Stock #MarketScreener https://t.co/9OI0H5lNAj https://t.co/vVW9zc9YrM",
+      "label": 2
+    },
+    {
+      "sentence": "$EVI $CLE - EVI Industries to acquire Commercial Laundry Equipment Company https://t.co/P1o8hQjea4",
+      "label": 2
+    },
+    {
+      "sentence": "The Fed may be about to get a lot more involved in the bond market (via @bopinion) https://t.co/WxC8AWRRaS",
+      "label": 2
+    },
+    {
+      "sentence": "LIVE NOW: Press conference with #FOMC Chair Powell: https://t.co/sh1FXgYlwr and https://t.co/FJa6TbkDMt",
+      "label": 2
+    },
+    {
+      "sentence": "Only 66% of Baby Boomers Think They'll Have Enough Money in Retirement",
+      "label": 2
+    },
+    {
+      "sentence": "Impeachment Reaches Decision Stage as Democrats Review Evidence - BBG https://t.co/4FaXv9eIhV",
+      "label": 2
+    },
+    {
+      "sentence": "What’s happening to Uber in London isn’t just a local challenge. It’s a test of how it can do business anywhere out… https://t.co/hK5bgl6OFB",
+      "label": 2
+    },
+    {
+      "sentence": "$WIRES: On The Wires https://t.co/jBQMTAVRbn",
+      "label": 2
+    },
+    {
+      "sentence": "$ITHUF - iAnthus Defaults On Debt: What Comes Next?. https://t.co/3Tb0wenS3x #investing #economy #finance",
+      "label": 2
+    },
+    {
+      "sentence": "Leaders from BaubleBar, b8ta, and Leap share what they’ve learned about the move from digital commerce to storefron… https://t.co/vOrWsEW7lY",
+      "label": 2
+    },
+    {
+      "sentence": "El Salvador president's strong-arm tactics spark outrage https://t.co/hdr7gv0VwR",
+      "label": 2
+    },
+    {
+      "sentence": "Porsche is going all in on electric vehicles, but the legendary 911 will be the last of the brand’s lineup to make… https://t.co/cenmzD3pmN",
+      "label": 2
+    },
+    {
+      "sentence": "Disney Streaming Boss Kevin Mayer: App Architecture to Blame for Disney Plus Stumbles - Nasdaq",
+      "label": 2
+    }
+  ]
+}
