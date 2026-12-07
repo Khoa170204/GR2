@@ -13,8 +13,6 @@ import pandas as pd
 import torch
 import torch.nn.functional as F
 
-from scoring import make_weights
-
 SIGNALS = ['G_old', 'Jh_all', 'Cf_all', 'Jf_all', 'Jf_same', 'r', 'R', 'L', 'N']
 SPLIT = ['G_old', 'Jh_all', 'Jf_all', 'Jf_same']  # signals recomputed on two halves of meta
 
@@ -141,7 +139,7 @@ def run_diagnosis(args, dataset, folder, model, tokenizer, frames, syn, scores, 
     # 4. Assemble signals (all, and the two meta halves) and the RLN signals for comparison.
     full = mean_reference(dots.reshape(n, 3, 2), count, y)
     last = mean_reference(head_dots.reshape(n, 3, 2), count, y)
-    _, r = make_weights(scores['R'], scores['L'], scores['N'], 0.5, 2.0, mode='raw')
+    r = scores['R'] * scores['L'] * scores['N']  # thứ hạng Spearman không đổi khi chia cho trung bình
     table = pd.DataFrame({'label': y, 'G_old': g_old[:, 0], 'G_old_A': g_old[:, 1], 'G_old_B': g_old[:, 2],
                           'Jh_all': last['all'], 'Jh_all_A': last['A'], 'Jh_all_B': last['B'],
                           'Jf_all': full['all'], 'Jf_all_A': full['A'], 'Jf_all_B': full['B'],

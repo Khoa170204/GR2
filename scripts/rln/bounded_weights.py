@@ -1,34 +1,26 @@
-"""Weight every synthetic row, using the validation-best seed model at epoch one."""
+"""Trọng số cho câu synthetic: RLN (E3, E4) và RLN + G (E6, E7, E8)."""
 import numpy as np
 import pandas as pd
 import torch
 from transformers import TrainerCallback
 
 from scoring import (assigned_label_probabilities, head_features, head_gradients,
-                     make_weights, release_gpu, student_probabilities)
+                     release_gpu, student_probabilities)
 
 
 METHODS = {
-    'E1': 'seed only',
-    'E2': 'uniform',
+    'E1': 'seed only (M0)',
+    'E2': 'uniform, continued from M0',
     'E3': 'static RLN',
     'E4': 'dynamic RLN',
-    'E5': 'static gradient',
-    'E6': 'static RLN + static gradient',
-    'E7': 'dynamic RLN + static gradient',
-    'E8': 'dynamic RLN + dynamic gradient',
-    'E9': 'RLN, L updated every step',
-    'E10': 'R*N/p, p updated every epoch',
-    'E11': 'R*N/p, p updated every step',
-    'E12': 'L only, every step',
-    'E13': 'R*L, every step',
-    'E14': 'L*N, every step',
+    'E5': 'uniform, from pretrained DistilBERT (LREC-style)',
+    'E6': 'static RLN + static G',
+    'E7': 'dynamic RLN + static G',
+    'E8': 'dynamic RLN + dynamic G',
 }
-USE_RLN = {'E3', 'E4', 'E6', 'E7', 'E8', 'E9', 'E10', 'E11', 'E12', 'E13', 'E14'}
-USE_GRADIENT = {'E5', 'E6', 'E7', 'E8'}
-DYNAMIC_L = {'E4', 'E7', 'E8', 'E10'}
-STEP = {'E9': ('RN', 'L'), 'E11': ('RN', 'inv'), 'E12': ('', 'L'),
-        'E13': ('R', 'L'), 'E14': ('N', 'L')}
+USE_RLN = {'E3', 'E4', 'E6', 'E7', 'E8'}
+USE_GRADIENT = {'E6', 'E7', 'E8'}
+DYNAMIC_L = {'E4', 'E7', 'E8'}      # L tính lại ở mỗi epoch; riêng E8 tính lại cả G
 
 
 def gradient_scores(model, tokenizer, synthetic, reference, batch_size, config):
@@ -66,86 +58,49 @@ def initial_scores(experiments, model, tokenizer, frames, synthetic, batch_size,
         scores['G'] = gradient_scores(model, tokenizer, synthetic, frames['meta'], batch_size, config)
     return scores
 
-def step_base(experiment, scores, size):
-    """Phần tĩnh của trọng số mỗi bước: tích các điểm R, N đã chọn (bằng 1 nếu không chọn)."""
-    base = np.ones(size)
-    for key in STEP[experiment][0]:
-        base = base * scores[key]
-    return base
 
-def weight_table(experiment, scores, size, blend="relative", strength=0.5, weight_mode = "clip"):
-    table = pd.DataFrame({'synthetic_index': np.arange(size)})
-    if experiment in ("E6", "E7", "E8") and weight_mode == "minmax":
-        for key in ("R", "L", "N", "G"):
-            table[key] = scores[key]
+def minmax(x):
+    low, high = x.min(), x.max()
+    return np.ones_like(x) if high == low else (x - low) / (high - low)
 
-        # mode="raw" trả về Q và r = Q / mean(Q).
-        # Hai cận chỉ được make_weights dùng khi mode="clip".
-        q, r = make_weights(
-            scores["R"], scores["L"], scores["N"],
-            minimum=0.5, maximum=2.0, mode="raw",
-        )
-        g = np.asarray(scores["G"], dtype=np.float64)
 
-        if blend == "add":
-            combined = r + strength * g
-        elif blend == "relative":
-            combined = r * (1.0 + strength * g)
-        elif blend == "th1":
-            combined = 1.0 - strength * r + strength * g
-        elif blend == "th2":
-            combined = 1.0 - (strength * r + strength * g)
-        elif blend == "convex":
-            combined = (1.0 - strength) * r + strength * g
-        else:
-            raise ValueError(f"Unsupported blend for final Min-Max: {blend}")
+def zscore(x):
+    return (x - x.mean()) / x.std()
 
-        if not np.isfinite(combined).all():
-            raise ValueError("Non-finite combined RLN and gradient scores.")
 
-        lower = combined.min()
-        upper = combined.max()
+BLENDS = {   # r = Q / mean(Q), g = G, s = gradient strength
+    'zscore': lambda r, g, s: (1 - s) * zscore(r) + s * zscore(g),
+    'relative': lambda r, g, s: r * (1 + s * g),
+    'rlng': lambda r, g, s: r * (1 - s + s * minmax(g)),   # s = 1: r * min-max(G)
+    'add': lambda r, g, s: r + s * g,
+    'convex': lambda r, g, s: (1 - s) * r + s * g,
+    'th1': lambda r, g, s: 1 - s * r + s * g,
+    'th2': lambda r, g, s: 1 - (s * r + s * g),
+}
 
-        if upper == lower:
-            # Mọi câu bằng điểm nhau: áp dụng quy ước trọng số đồng đều.
-            weights = np.ones_like(combined)
-        else:
-            weights = (combined - lower) / (upper - lower)
+def scale(combined, mode):
+    """minmax: đưa về [0, 1]. raw: giữ nguyên rồi chia trung bình (trung bình 1); điểm âm đặt bằng 0."""
+    if mode == 'minmax':
+        return minmax(combined)
+    combined = np.maximum(combined, 0)
+    return combined / combined.mean()
 
-        table["Q"] = q
-        table["r"] = r
-        table["base"] = r
-        table["combined"] = combined
-        table["weight"] = weights
-        return table
-    base = np.ones(size)
-    if experiment in USE_RLN:
-        for key in 'RLN':
-            table[key] = scores[key]
-        mode = weight_mode if experiment in ('E3', 'E4', 'E10') else 'clip'
-        table['Q'], base = make_weights(
-            scores['R'], scores['L'], scores['N'], 0.5, 2.0, mode=mode
-        )
-    table['base'] = base
+
+def weight_table(experiment, scores, strength, blend='zscore', mode='minmax'):
+    """Q = R*L*N, r = Q / mean(Q).
+    E3, E4: weight = scale(r).  E6, E7, E8: weight = scale(BLENDS[blend](r, G, s))."""
+    table = pd.DataFrame({key: scores[key] for key in 'RLN'})
+    table.index.name = 'synthetic_index'
+    table['Q'] = table.R * table.L * table.N
+    combined = table.Q.to_numpy() / table.Q.mean()
     if experiment in USE_GRADIENT:
         table['G'] = scores['G']
-        g = scores['G']
-        if blend == "relative":
-            base = base * (1 + strength * g)
-        elif blend == "add":
-            base = base + strength * g
-        elif blend == "product":
-            base = base * g
-        elif blend == "gradient_only":
-            base = strength * g
-        else:
-            raise ValueError(f"Unknown blend: {blend}")
-    if experiment in USE_GRADIENT:
-        base = np.clip(base, 0.5, 2.0)
-
-    table['weight'] = base
+        combined = BLENDS[blend](combined, table.G.to_numpy(), strength)
+    weight = scale(combined, mode)
+    if not np.isfinite(weight).all():
+        raise ValueError('Non-finite weights.')
+    table['weight'] = weight
     return table
-
 
 class MutableWeights(torch.utils.data.Dataset):
     """Read current weights at fetch time, not a stale Arrow/Pandas copy."""
@@ -162,7 +117,6 @@ class MutableWeights(torch.utils.data.Dataset):
     def __getitem__(self, index):
         row = dict(self.base[int(index)])
         row['weight'] = float(self.weights[int(index)])
-        row['synthetic'] = float(int(index) >= self.seed_count)
         return row
 
     def __getitems__(self, indices):
@@ -192,20 +146,15 @@ class BoundedWeights(TrainerCallback):
         epoch = int(round(state.epoch or 0)) + 1
         if epoch == self.last_epoch or (epoch > 1 and self.experiment not in DYNAMIC_L):
             return control
-        if epoch > 1 or self.experiment == 'E10':
+        if epoch > 1:   # từ epoch 2, tính lại bằng model hiện tại
             p = student_probabilities(model, self.tokenizer, self.synthetic,
                 self.config['dataset'], self.batch_size, self.config['max_length'])
-            self.scores['L'] = 1 / np.maximum(p, 1e-3) if self.experiment == 'E10' else 1 - p
+            self.scores['L'] = 1 - p
             if self.experiment == 'E8':
                 self.scores['G'] = gradient_scores(model, self.tokenizer, self.synthetic,
                     self.meta, self.batch_size, self.config)
-        table = weight_table(
-            self.experiment, self.scores, len(self.synthetic),
-            blend=self.config.get("blend", "relative"),
-            strength=self.config.get("gradient_strength", 0.5),
-            weight_mode=self.config.get("weight_mode", "clip"),
-        )
+        table = weight_table(self.experiment, self.scores, self.config['gradient_strength'], self.config['blend'], self.config['weight_mode'])
         self.data.update(table.weight.to_numpy())
-        table.to_csv(self.folder / f'epoch_{epoch:03}.csv', index=False)
+        table.to_csv(self.folder / f'epoch_{epoch:03}.csv')
         self.last_epoch = epoch
         return control

@@ -4,7 +4,6 @@ import random
 import numpy as np
 import torch
 
-from sklearn.preprocessing import QuantileTransformer
 from data_utils import normalize_label
 
 

@@ -131,6 +131,18 @@ def build_seed_trainer(args, output, frames):
     )
     return trainer, tokenizer, validation_data, tokenize, names
 
+def fresh_model(config):
+    """DistilBERT gốc, chưa học gì: khởi tạo và đóng băng giống M0 (dùng cho E5)."""
+    from transformers import DistilBertForSequenceClassification, set_seed
+    set_seed(config['train_seed'])
+    names = LABELS[config['dataset']]
+    model = DistilBertForSequenceClassification.from_pretrained(
+        config['model'], revision=config['model_revision'], num_labels=3,
+        id2label=names, label2id={label: index for index, label in names.items()})
+    for layer in model.distilbert.transformer.layer[:config['freeze_layers']]:
+        for parameter in layer.parameters():
+            parameter.requires_grad = False
+    return model
 
 def build_stage_trainer(args, folder, config, frames, train, model, tokenizer):
     import torch
@@ -152,14 +164,10 @@ def build_stage_trainer(args, folder, config, frames, train, model, tokenizer):
     def collate(features):
         copies = [dict(item) for item in features]
         sample_weights = torch.tensor([item.pop('weight') for item in copies], dtype=torch.float32)
-        synthetic = torch.tensor([item.pop('synthetic', 0.0) for item in copies]).bool()
         batch = padding_collator(copies)
         batch["weight"] = sample_weights
-        batch["synthetic"] = synthetic
         return batch
     class WeightedTrainer(Trainer):
-        step_form = None   # None: dùng cột weight như cũ; 'L' hoặc 'inv': tính trọng số từ p ở mỗi bước
-        max_weight = 0.0   # trọng số synthetic lớn nhất đã gặp khi train
         def compute_loss(
             self,
             model,
@@ -172,7 +180,6 @@ def build_stage_trainer(args, folder, config, frames, train, model, tokenizer):
             sample_weights = (
                 inputs.pop("weight").float()
             )
-            synthetic = inputs.pop("synthetic")
             outputs = model(**inputs)
             losses = F.cross_entropy(
                 outputs.logits.float(),
@@ -182,14 +189,6 @@ def build_stage_trainer(args, folder, config, frames, train, model, tokenizer):
                     config["label_smoothing"]
                 ),
             )
-            if self.step_form and synthetic.any():
-                # p = xác suất model hiện tại gán cho nhãn của GPT (coi là hằng số, không có gradient)
-                p = outputs.logits.float().softmax(-1).gather(1, labels[:, None]).squeeze(1).detach()
-                dynamic = (1 - p) if self.step_form == 'L' else 1 / p.clamp_min(1e-3)
-                q = sample_weights * dynamic                      # lúc này sample_weights = R*N (hoặc R, N, 1)
-                q = q / q[synthetic].mean().clamp_min(1e-12)      # trung bình synthetic = 1, cùng thang với seed
-                sample_weights = torch.where(synthetic, q, torch.ones_like(q))
-                self.max_weight = max(self.max_weight, q[synthetic].max().item())
             loss = (sample_weights * losses).sum() / (
                 sample_weights.sum().clamp_min(1e-12)
             )
